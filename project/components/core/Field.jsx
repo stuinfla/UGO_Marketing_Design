@@ -16,8 +16,7 @@ export function Field({
   ...rest
 }) {
   const [focus, setFocus] = React.useState(false);
-  const autoId = React.useId();
-  const fid = id || autoId;
+  const fid = id || `f-${Math.random().toString(36).slice(2, 8)}`;
 
   const control = {
     width: "100%",
@@ -46,7 +45,7 @@ export function Field({
             fontFamily: "var(--font-display)",
             fontWeight: 900,
             textTransform: "uppercase",
-            letterSpacing: "0.1em",
+            letterSpacing: 0,
             fontSize: "11px",
             color: "var(--text-primary)",
             marginBottom: "7px",

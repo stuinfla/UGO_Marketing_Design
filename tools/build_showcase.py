@@ -151,23 +151,23 @@ TEMPLATE = """<!doctype html>
   header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:28px 0;border-bottom:1px solid var(--border-hairline)}
   header img{height:34px;width:auto}
   .hero{padding:48px 0 24px}
-  .hero h1{font-family:var(--font-serif);text-transform:none;letter-spacing:0;font-weight:400;font-size:clamp(34px,5vw,60px);line-height:1.04}
-  .cta{display:inline-block;margin-top:8px;padding:15px 30px;border-radius:999px;background:var(--accent);color:var(--accent-contrast);font-family:var(--font-display);font-weight:900;text-transform:uppercase;letter-spacing:.09em;font-size:14px}
+  .hero h1{font-family:var(--font-serif);text-transform:none;font-weight:400;font-size:clamp(34px,5vw,60px);line-height:1.04}
+  .cta{display:inline-block;margin-top:8px;padding:15px 30px;border-radius:999px;background:var(--accent);color:var(--accent-contrast);font-family:var(--font-display);font-weight:900;text-transform:uppercase;font-size:14px}
   .cta:hover{text-decoration:none;background:var(--accent-hover)}
   .cta.ghost{background:transparent;color:var(--accent);box-shadow:inset 0 0 0 1.5px var(--accent);margin-left:8px}
   .cta.ghost:hover{background:var(--accent);color:var(--accent-contrast)}
   h2{margin:56px 0 18px;font-size:var(--text-xl)}
-  .oneline{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:18px 0 12px;padding:18px 20px;background:var(--ugo-white);border-radius:var(--radius-md);box-shadow:var(--shadow-md);max-width:900px}
+  .oneline{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:18px 0 12px;padding:18px 20px;background:var(--ugo-beige);border:1.5px solid var(--border-strong);border-radius:var(--radius-md);max-width:900px}
   .oneline code{flex:1 1 320px;font-family:var(--font-body);font-weight:400;font-size:18px;color:var(--text-primary);line-height:1.45;word-break:break-word}
-  .copy{font-family:var(--font-display);font-weight:900;text-transform:uppercase;letter-spacing:.09em;font-size:13px;padding:12px 22px;border-radius:999px;border:0;background:var(--accent);color:var(--accent-contrast);cursor:pointer}
+  .copy{font-family:var(--font-display);font-weight:900;text-transform:uppercase;font-size:13px;padding:12px 22px;border-radius:999px;border:0;background:var(--accent);color:var(--accent-contrast);cursor:pointer}
   .small{font-size:15px;color:var(--text-muted);max-width:70ch}
   .small a{text-decoration:underline}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:24px}
   .card{display:flex;flex-direction:column;gap:4px;color:var(--text-body)}
   .card:hover{text-decoration:none}
-  .frame{position:relative;overflow:hidden;border-radius:var(--radius-md);background:var(--ugo-white);box-shadow:var(--shadow-md);margin-bottom:8px}
+  .frame{position:relative;overflow:hidden;border-radius:var(--radius-md);background:var(--ugo-beige);border:1.5px solid var(--border-strong);margin-bottom:8px}
   .frame iframe{border:0;transform-origin:0 0;pointer-events:none;position:absolute;top:0;left:0}
-  .card b{font-family:var(--font-display);font-weight:900;text-transform:uppercase;letter-spacing:.06em;font-size:13px;color:var(--text-primary)}
+  .card b{font-family:var(--font-display);font-weight:900;text-transform:uppercase;font-size:13px;color:var(--text-primary)}
   .card span{font-size:14px;color:var(--text-muted)}
 </style></head><body>
 <header><img src="system/assets/logos/UGO_Logo_horizontal_trim.png" alt="U-GO University"><a class="ugo-eyebrow" href="use-with-claude.html">How to use it</a></header>

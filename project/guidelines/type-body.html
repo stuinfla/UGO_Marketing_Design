@@ -1,19 +1,21 @@
-<!-- @dsCard group="Type" viewport="700x320" name="Body — David" subtitle="Paragraphs & UI text — light by default" -->
+<!-- @dsCard group="Type" viewport="700x320" name="Subheads and body: David" subtitle="David Regular for subheads, David ExtraLight for body copy, sentence case" -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../components/bundle.css">
 <style>
-  body { margin: 0; padding: 32px 36px; background: var(--surface-page); }
-  .lead { font-family: var(--font-body); font-weight: 200; font-size: 19px; line-height: 1.5; color: var(--text-body); max-width: 56ch; margin: 0 0 16px; }
-  .reg { font-family: var(--font-body); font-weight: 400; font-size: 15px; line-height: 1.55; color: var(--text-body); max-width: 56ch; margin: 0; }
-  .tag { font-family: var(--font-body); font-weight: 400; font-size: 12px; color: var(--text-muted); margin-top: 16px; }
+  body { margin: 0; padding: 26px 32px; background: var(--surface-page); color: var(--text-body); font-family: var(--font-body); }
+  .note { font-family: var(--font-body); font-weight: 400; font-size: 12px; line-height: 1.4; color: var(--text-muted); margin: 12px 0 0; }
+  .lab { font-family: var(--font-body); font-weight: 400; font-size: 12px; color: var(--text-body); margin: 6px 0 0; }
+  .hex { font-family: var(--font-display); font-weight: 900; font-size: 11px; color: var(--text-muted); margin: 2px 0 0; text-transform: uppercase; }
+  .sub{font-family:var(--font-body);font-weight:400;font-size:20px;color:#1C3B40;margin:0 0 8px}.body{font-family:var(--font-body);font-weight:200;font-size:17px;line-height:1.55;color:var(--text-body);max-width:58ch;margin:0}
 </style>
 </head>
 <body>
-  <p class="lead">Where gender gaps in education are largest, the potential for impact is greatest. That's why U-GO partners with ambitious donors at scale.</p>
-  <p class="reg">David Regular (400) takes over at small sizes and for emphasis, where ExtraLight would lose legibility. Keep measure under ~68 characters.</p>
-  <p class="tag">David ExtraLight (200) = default · David Regular (400) = emphasis / small UI</p>
+<p class="sub">Where gender gaps in education are largest</p>
+<p class="body">The potential for impact is greatest. U-GO partners with ambitious donors at scale to fund higher education scholarships for talented young women in low-income countries. <span style="font-weight:400">David Regular adds emphasis</span> where it is needed.</p>
+<p class="note">Never David at display sizes, never all-caps body. Captions, sources and table cells use David Regular so they stay readable.</p>
 </body>
 </html>

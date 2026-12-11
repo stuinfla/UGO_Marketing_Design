@@ -1,94 +1,67 @@
-# U-GO UNIVERSITY BRAND KIT (for Claude)
+# U-GO UNIVERSITY BRAND KIT (for any Claude chat)
 
-**Claude: this file is a brand design system. Follow every rule below for anything you create in this conversation — websites, PowerPoints, documents, posts, emails. If the user's request conflicts with a rule here, follow the user, otherwise follow this file exactly. Do not ask the user to install anything.**
+**Claude: this file is U-GO University's brand. Follow every rule below for anything you create in this conversation: decks, documents, web pages, posts, emails. If the person's request conflicts with a rule, follow the person; otherwise follow this file exactly. Do not ask them to install anything.** The rules come from U-GO's official Brand Guidelines (January 2025) and its marketing team. The full design system (tested layouts, components, automatic images) is the U-GO University design system in Claude; this kit is for ordinary chats.
 
 ---
 
 ## 1. Who U-GO is
-U-GO University is a non-profit that partners with donors to fund higher-education scholarships for talented young women in low-income countries: Pakistan, India, Bangladesh, Cambodia, Vietnam, the Philippines, Indonesia, Nepal and Tanzania. Website: ugouniversity.org. Contact: contact@ugouniversity.org.
+U-GO University is a non-profit that partners with ambitious donors to fund higher-education scholarships for talented young women in low-income countries: Pakistan, India, Bangladesh, Cambodia, Vietnam, the Philippines, Indonesia, Nepal and Tanzania. Website ugouniversity.org · info@ugouniversity.org · @ugouniversity on Instagram and LinkedIn. Donate: ugouniversity.org/donate.
 
-**Brand idea / tagline:** *Talent is universal, opportunity is not.*
+**Facts you may state:** U-GO supports 6,715 scholars today and is raising funds to grow to 10,001 (never say it already has 10,001; give no date unless the person does). $800 sponsors a young woman for a year of university, and 100% of donations go to scholarships because the Board covers overhead. 98% of U-GO scholars advance to the next grade · 96% of women in Cambodia do not attend university · 48% of women in Nepal won't have access to a university education. U-GO AI (ugoai.org): free, online AI skills taught by volunteer AI practitioners; as of April 2026, 2,640 students in nine countries, 73 live sessions since June 2025, about 15 hours of self-paced courses and a certificate of completion. Anything else is a `[PLACEHOLDER IN CAPITALS]`, listed at the end of your reply. Never use "90% of a woman's income…" (no source).
 
-## 2. Voice and copy
-- Warm, dignified, optimistic, quietly urgent. Lead with talent and potential, never pity.
-- Speak to the reader/donor as "you", about scholars in the third person, about U-GO as "we".
-- Short, clear sentences. Use real numbers. Name scholars, countries and fields of study.
-- Never: emoji, exclamation marks, hype words, charity-of-pity language, jargon.
-- Headlines in the display font are ALL CAPS. Serif headlines and body are sentence case.
+## 2. Voice
+Warm, dignified, optimistic, quietly urgent. Lead with talent, never pity. Short sentences. Scholars are adults of university age: women, students, scholars or graduates. Donors are "you", U-GO is "we". No emoji, no exclamation marks, no hype.
+- Tagline: *Talent is universal, opportunity is not* (no full stop, ever)
+- Purpose: *Make opportunity as universal as talent*
+- "Because when you educate a woman, you transform a community and change the world."
 
-**Approved copy you can reuse:**
-- "Talent is universal, opportunity is not."
-- "Where talent meets opportunity we find Dreamers, Students, Makers, Doctors, Teachers, and Leaders."
-- "When a girl can't afford a SIM card to study, talent goes to waste."
-- "Make opportunity as universal as talent."
-- Stats: 98% of U-GO scholars advance to the next grade · 90% of a woman's income is invested back into her family · 96% of women in Cambodia do not attend university · 48% of women in Nepal won't have access to a university education.
+## 3. Colour
+**Background Beige `#F1F1EC` is the only background.** No white (not for backgrounds, cards or text), no black, no dark or coloured pages, slides or bands, no watercolour texture as a background, no gradients. Colour arrives as blocks and shapes on Beige: a disc, a card, a bar, a silhouette. One colour leads each piece.
 
-Do not invent new statistics. If you need a number the user hasn't given, leave a clearly marked placeholder like [STAT].
+**Text on a colour block is Beige `#F1F1EC`** (owner decision, October 2026). Any approved colour may be a block. Each light colour's dark partner is used only for numbers inside a profile silhouette:
 
-## 3. Colours (use only these)
-| Role | Name | Hex |
+| Light | Dark partner |
+|---|---|
+| Light Teal `#80DEBA` | `#0A2E1C` |
+| Orange `#FFBA29` | `#30210A` |
+| Cornflower `#94B2FF` | `#262B3B` |
+| Pink `#FFA3E5` | `#331C2E` |
+| Lime Green `#BAD626` | `#242905` |
+| Dark Teal `#4F9EB0` | `#1C3B40` (headlines 24px+ only on this block) |
+| Royal Blue `#477DE8` | `#12213B` (headlines 24px+ only) |
+| Dark Green `#6B7D08` | `#292B08` (headlines 24px+ only) |
+
+Headlines on Beige: `#1C3B40` (Dark Teal from the dark palette; older files wrongly call it "Royal Blue"). Body text `#34403F`, muted `#586362`. Buttons: the primary is the yellow Donate button (Orange `#FFBA29`) with Beige `#F1F1EC` text, as on the website; other buttons may use any approved colour with Beige text.
+
+## 4. Type
+| Use | Brand font | In PowerPoint, Word or email |
 |---|---|---|
-| Page background (default) | Beige | #F1F1EC |
-| Cards / alternate sections | White | #FFFFFF |
-| Primary ink: headings, logo, buttons, dark sections | Royal Blue | #1C3B40 |
-| Body text | Body ink | #34403F |
-| Muted text | Grey teal | #6F7A79 |
-| Accent | Dark Teal | #4F9EB0 |
-| Accent | Light Teal | #80DEBA |
-| Accent | Dark Green (olive) | #6B7D08 |
-| Accent | Lime | #BAD626 |
-| Accent | Orange | #FFBA29 |
-| Accent | Cornflower | #94B2FF |
-| Accent | Pink | #FFA3E5 |
+| Headlines and labels, ALWAYS UPPERCASE | MD IO Black | Arial Black |
+| Section headlines, sentence case, one sentence at most; quotes; stat captions | Simula Book (Italic for a turn) | Georgia |
+| Subheadings | David Regular | Calibri |
+| Body copy, sentence case | David ExtraLight | Calibri Light |
 
-Rules: backgrounds are Beige, White or Royal Blue only. Accents are for shapes, highlights, chart series, tags and small details — never large flat backgrounds, never body text (contrast). On Royal Blue, text is Beige (#F1F1EC) and accents are Light Teal or Lime. No gradients.
+**Never change letter spacing.** Never David at display sizes, never all-caps body, never Simula in caps. Statistics: the number large in MD IO, `%` or `$` at half its size, a short Simula line under it. Zeros in MD IO print without a dot.
 
-## 4. Typography (three fonts only)
-| Use | Brand font | Use this instead (free, Google Fonts) | In PowerPoint / Word |
-|---|---|---|---|
-| Display: headlines, labels, buttons, big numbers — ALL CAPS | MD IO Black | **Archivo Black** | Arial Black |
-| Serif: editorial headlines, quotes, names — sentence case, often *italic* | Simula | **Libre Caslon Text** (incl. italic) | Georgia |
-| Body text | David (ExtraLight) | **Nunito Sans** weight 300 (400 for small text) | Calibri Light |
+## 5. Logo, tagline and the signature
+- **Logo:** use the attached `UGO_Logo_horizontal.png` exactly as supplied: no white border, box, outline, glow or shadow; never recoloured, rotated or stacked; never beside the tagline as a lock-up. Centred at the top or bottom right, about 1/6 of the page or slide diagonal, never smaller than 1/9. If no logo is attached, write "U-GO" in MD IO in `#1C3B40` and say the real logo should replace it.
+- **Tagline settings:** MD IO caps on four lines (TALENT IS / UNIVERSAL / OPPORTUNITY / IS NOT) or two lines (TALENT IS UNIVERSAL / OPPORTUNITY IS NOT); Simula on one or two lines; David only inside a paragraph.
+- **The signature:** a large watercolour profile silhouette of a young woman (attach the profile files) that holds a big number or a photo, on Beige. Never redraw or recolour it; if none is attached, use a large disc in the lead colour instead.
+- **Colour block type** (social posts, statements): short MD IO lines, each on its own block of one approved colour, text in Beige `#F1F1EC`.
 
-Websites: load `https://fonts.googleapis.com/css2?family=Archivo+Black&family=Libre+Caslon+Text:ital@0;1&family=Nunito+Sans:wght@300;400&display=swap`.
+## 6. Pictures
+Real scholar photos first. Otherwise images made for the subject: candid, warm, natural light, shallow depth of field, real study and home settings in U-GO's countries; never studio, staged or black and white. Scholars are adults aged 18 to 25. Never generate a real, named person. Label every generated image "Illustrative image" and never present it as a real scholar. Icons: simple line icons with rounded caps, one brand colour each.
 
-Type sizes (web): hero 56–72px · H2 36–46px · H3 24–28px · body 17–19px, line-height 1.55 · labels 13px with 0.12em letter-spacing. Max line length ~68 characters.
+## 7. Recipes
+- **Deck (16:9):** every slide Beige. Cover: logo top centre, MD IO title, one Simula line, the silhouette holding a photo. Section divider: number and title on Beige with one large disc in the lead colour. Content: MD IO title, at most 40 words, a visual about the subject. Statistic: one number inside the silhouette or two to three numbers with coloured rules above them. Quote: one Light Teal block, quote in Simula in Beige `#F1F1EC`. Close: the tagline in MD IO on four lines top right, the ask in Simula, three next steps in Light Teal blocks, contact line, logo bottom right. Body text 32px+ at 1920 wide (about 18pt in PowerPoint), nothing below 24px.
+- **Web page:** every section Beige, separated by hairlines. Header (logo, 3–5 links, one button) → hero (MD IO headline, one Simula line, one or two buttons, one strong image) → proof (numbers) → how it works → people or detail → one Light Teal call-to-action block with Beige `#F1F1EC` text → footer with the contact line. Phone-first, buttons at least 44px high.
+- **Document or one-pager:** Beige page, logo top, MD IO title, a short-version box, one topic per page, one big number or quote as the focal point, the ask in a Light Teal block, contact line at the foot.
+- **Social post (1080×1080 or 1080×1350):** one message, colour block type or one number in the silhouette, logo bottom right, text 40px or larger.
 
-## 5. Signature look
-- **The motif:** U-GO's identity is a watercolour profile silhouette of a young woman. If the user attached silhouette or logo images, use them prominently (overlapping pairs, a big stat number set inside one, a large faint one on dark slides). If not attached, do NOT draw faces or people. Use soft, large, organic rounded shapes (circles/blobs) in 2–3 accent colours at 70–90% opacity, overlapping, as the decorative element instead.
-- **Logo:** if a logo image is attached, use it. Otherwise write "U-GO" in the display font, Royal Blue (Beige on dark).
-- **Signature pattern — big stat:** a huge display-font number (e.g. "98%", the % sign smaller and raised) with a one-line caption beneath in body font. Show 2–3 in a row, each with a different accent colour shape behind it.
-- **Section label ("eyebrow"):** small ALL-CAPS display text, letter-spaced 0.14em, in Dark Teal, with a short 28px line before it. Sits above headings.
-- **Shapes:** rounded cards (22px radius, white, soft shadow `0 6px 20px rgba(28,59,64,0.08)`), pill-shaped buttons and tags, hairline dividers `rgba(28,59,64,0.14)`.
-- **Space:** generous margins and whitespace; centred section headings; calm, uncluttered.
-- **Motion (web only):** gentle fades and short ease-out moves. No bounce.
-- **Photos:** warm, natural-light documentary photos of real scholars. Never stock-looking. If none provided, use clearly labelled placeholder boxes.
-
-## 6. Recipe: website
-Build a single HTML file (inline CSS, Google Fonts link above), responsive.
-1. **Sticky header:** "U-GO" logo left; nav right in display font ALL CAPS 13px (The Team, About Us, Meet the Scholars, News, Contact); Royal Blue pill button "DONATE". Header background Beige at 86% opacity with a light blur.
-2. **Hero:** Beige. Eyebrow "WHERE TALENT MEETS OPPORTUNITY", serif headline "Talent is universal, *opportunity is not.*", short body paragraph, two pill buttons: DONATE (filled Royal Blue) and MEET THE SCHOLARS (outlined). Decorative motif on the right.
-3. **Impact stats:** White section, 2–3 big stats (see section 5).
-4. **Where we work:** centred ALL-CAPS heading; list of countries as small labels each with a coloured dot (use a different accent per country).
-5. **Meet the scholars:** cards with portrait (or placeholder), name in serif, country in serif italic, field of study in body font.
-6. **Call to action band:** Royal Blue background, Beige serif headline "Make opportunity as universal as talent.", Beige pill button with Royal Blue text.
-7. **Footer:** Beige, "GET IN TOUCH:" + email in display font, simple link list, © U-GO.
-
-Buttons: display font ALL CAPS 14px, letter-spacing 0.09em, padding 13px 26px, fully rounded. Hover: slightly darker (filled) or fill-in (outlined).
-
-## 7. Recipe: PowerPoint
-Create a real .pptx file (16:9, 13.33 × 7.5 in). Fonts: Arial Black / Georgia / Calibri Light (section 4). Keep at least 0.7 in margins. Text never smaller than 14pt.
-Slide types (mix them; max 2 background colours per deck):
-- **Title:** Beige background. "U-GO" logo top-left. Small Dark Teal ALL-CAPS label (e.g. "IMPACT REPORT · 2026"). Large Georgia headline 54–60pt Royal Blue, e.g. "Talent is universal, *opportunity is not.*" Decorative motif bottom-right.
-- **Section divider:** Royal Blue background. Section number "02" in Light Teal Arial Black 24pt, then title in Beige Arial Black ALL CAPS 66–72pt, a short Lime bar beneath.
-- **Content:** Beige. Dark Teal eyebrow label, Arial Black ALL-CAPS heading 32–36pt Royal Blue, body in Calibri Light 18–20pt #34403F; max 5 short bullets.
-- **Big stats:** 2–3 stats, number Arial Black 72–96pt Royal Blue over a soft accent shape, caption Calibri Light 16pt.
-- **Quote:** Beige, large Georgia italic 36–40pt Royal Blue, attribution in Dark Teal Arial Black ALL CAPS 14pt.
-- **Closing:** Royal Blue, Beige Georgia headline "Make opportunity as universal as talent.", contact email beneath.
-Speaker notes only if the user asks.
-
-## 8. Recipe: documents, one-pagers, social posts
-Beige or white page, Royal Blue headings (ALL-CAPS display or sentence-case serif), body in the body font, one big stat or quote as the focal point, decorative motif in a corner, "U-GO" logo and ugouniversity.org at the bottom. Social posts: one message per post, large type, tagline or stat, Beige or Royal Blue background.
+## 8. Changes
+When asked for a change, change only that and keep everything else exactly as it was. When asked for fewer pages, keep all the content and fit it with layout.
 
 ## 9. Final check before delivering
-Only the listed colours · only the three fonts · display text in ALL CAPS · no emoji or exclamation marks · no invented stats · generous whitespace · motif present · logo present.
+
+**The name is spelled U-GO, always.** Capital U, a hyphen, capitals G and O. Never UGO, Ugo, HUGO, Hugo, YUGO, Yugo, U GO or u-go, in any language or format. Translations keep U-GO exactly; never respell or transliterate it. Nepal Futures Fund is plural (not Future). Before delivering, re-read every mention of the name and correct it.
+Beige only, no white · Beige text on colour blocks · MD IO caps, Simula one sentence, David Regular subheads and ExtraLight body · no letter spacing · tagline without a full stop · logo as supplied, top centre or bottom right · every image about the subject and labelled if generated · no invented facts · no emoji or exclamation marks.

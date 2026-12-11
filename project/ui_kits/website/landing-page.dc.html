@@ -1,0 +1,212 @@
+<!doctype html>
+<!-- RECIPE (tested on the design canvas, desktop 1280 to 1440 wide; landing-page.phone.dc.html shows it at 390). A worked example: an open-day page for the U-GO AI program. Copy it, keep the order and components, replace every word and every [BRACKET] with the person's facts, and generate new images for the topic. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>U-GO AI Program open day</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/ugo/tokens.css">
+<link rel="stylesheet" href="ds/ugo/components/bundle.css">
+<script src="ds/ugo/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div id="top" style="background: var(--surface-page); color: var(--text-body); font-family: var(--font-body);">
+
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.SiteHeader" logo-src="[ADDRESS OF UGO_Logo_horizontal.png AS PLACED]" logo-alt="U-GO University" home-href="#top" links="{{navLinks}}">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Button" as="a" href="#reserve" size="sm">Reserve a place</x-import>
+</x-import>
+
+<main>
+
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Hero" eyebrow="U-GO AI Program · Open day" title="Try AI with your own hands" serif-line="One free day on campus. *Three workshops, real tools.*" body="Write prompts that work, build a small app and use AI for research, with mentors beside you. If the day suits you, apply for the 12-week program before you leave." image-src="[ADDRESS OF A GENERATED IMAGE FOR THIS SECTION]" image-alt="[WHAT THE IMAGE SHOWS]" image-ratio="3 / 2">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Button" as="a" href="#reserve" size="lg">Reserve a free place</x-import>
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Button" as="a" href="#workshops" size="lg" variant="secondary">See the workshops</x-import>
+</x-import>
+
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Section" id="details" tone="card" eyebrow="The essentials" title="One day, three workshops, no cost">
+<div style="display: flex; flex-direction: column; gap: var(--space-8);">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.StatRow" stats="{{stats}}"></x-import>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: var(--space-4);">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Card" tone="beige" flat="{{yes}}" pad="md">
+<div style="display: flex; flex-direction: column; gap: var(--space-2);">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Eyebrow">Date</x-import>
+<p style="margin: 0; font-family: var(--font-serif); font-size: var(--text-lg); line-height: var(--leading-snug); color: var(--text-primary);">[DATE]</p>
+<p style="margin: 0; font-size: var(--text-base); font-weight: 400; color: var(--text-muted);">To be announced</p>
+</div>
+</x-import>
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Card" tone="beige" flat="{{yes}}" pad="md">
+<div style="display: flex; flex-direction: column; gap: var(--space-2);">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Eyebrow">City</x-import>
+<p style="margin: 0; font-family: var(--font-serif); font-size: var(--text-lg); line-height: var(--leading-snug); color: var(--text-primary);">[CITY]</p>
+<p style="margin: 0; font-size: var(--text-base); font-weight: 400; color: var(--text-muted);">To be announced</p>
+</div>
+</x-import>
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Card" tone="beige" flat="{{yes}}" pad="md">
+<div style="display: flex; flex-direction: column; gap: var(--space-2);">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Eyebrow">Venue</x-import>
+<p style="margin: 0; font-family: var(--font-serif); font-size: var(--text-lg); line-height: var(--leading-snug); color: var(--text-primary);">[UNIVERSITY CAMPUS AND BUILDING]</p>
+<p style="margin: 0; font-size: var(--text-base); font-weight: 400; color: var(--text-muted);">To be announced</p>
+</div>
+</x-import>
+</div>
+</div>
+</x-import>
+
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Section" id="workshops" tone="page" eyebrow="Hands-on workshops" title="Three workshops. You do the work." lede="Each session starts with a short demonstration, then you work on a real task with the tools open in front of you.">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: var(--space-5);">
+
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Card" pad="md">
+<div style="display: flex; flex-direction: column; gap: var(--space-4);">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.ImageFrame" src="[ADDRESS OF A GENERATED IMAGE FOR THIS SECTION]" alt="[WHAT THE IMAGE SHOWS]" ratio="4 / 3"></x-import>
+<div style="display: flex; flex-direction: column; gap: var(--space-3); align-items: flex-start;">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Tag" tone="lightTeal" solid="{{yes}}">Workshop 1</x-import>
+<h3 style="margin: 0; font-size: var(--text-xl);">Prompting basics</h3>
+<p style="margin: 0; font-size: var(--text-base); font-weight: 400;">Ask a clear question, give the context, check the answer. Learn how to get useful output from an AI tool and how to tell when it is wrong.</p>
+</div>
+</div>
+</x-import>
+
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Card" pad="md">
+<div style="display: flex; flex-direction: column; gap: var(--space-4);">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.ImageFrame" src="[ADDRESS OF A GENERATED IMAGE FOR THIS SECTION]" alt="[WHAT THE IMAGE SHOWS]" ratio="4 / 3"></x-import>
+<div style="display: flex; flex-direction: column; gap: var(--space-3); align-items: flex-start;">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Tag" tone="orange" solid="{{yes}}">Workshop 2</x-import>
+<h3 style="margin: 0; font-size: var(--text-xl);">Build a small app</h3>
+<p style="margin: 0; font-size: var(--text-base); font-weight: 400;">Go from an idea on paper to something that runs. You describe what you want, the AI writes with you, and you leave with a small working app.</p>
+</div>
+</div>
+</x-import>
+
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Card" pad="md">
+<div style="display: flex; flex-direction: column; gap: var(--space-4);">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.ImageFrame" src="[ADDRESS OF A GENERATED IMAGE FOR THIS SECTION]" alt="[WHAT THE IMAGE SHOWS]" ratio="4 / 3"></x-import>
+<div style="display: flex; flex-direction: column; gap: var(--space-3); align-items: flex-start;">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Tag" tone="cornflower" solid="{{yes}}">Workshop 3</x-import>
+<h3 style="margin: 0; font-size: var(--text-xl);">AI for research</h3>
+<p style="margin: 0; font-size: var(--text-base); font-weight: 400;">Find sources, summarise long papers and question what you read. Use AI to speed up your coursework without handing over your judgement.</p>
+</div>
+</div>
+</x-import>
+
+</div>
+<p style="margin: var(--space-5) 0 0; font-size: var(--text-base); font-weight: 400; color: var(--text-muted);">Illustrative images. What to bring: [LAPTOP OR EQUIPMENT REQUIREMENTS].</p>
+</x-import>
+
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Section" id="day" tone="sunken" eyebrow="The day" title="How the day runs" lede="Times and the order of sessions will be confirmed with the date.">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Timeline" steps="{{steps}}"></x-import>
+</x-import>
+
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Section" id="mentors" tone="card" eyebrow="Mentors" title="Meet the people who will work with you" lede="Mentors sit in on every workshop and stay afterwards. Ask them about the tools, your project ideas and what the 12-week program asks of you.">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: clamp(1.5rem, 4vw, 3rem); align-items: start;">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.ImageFrame" src="[ADDRESS OF A GENERATED IMAGE FOR THIS SECTION]" alt="[WHAT THE IMAGE SHOWS]" ratio="3 / 2" caption="Illustrative image"></x-import>
+<div style="display: flex; flex-direction: column; gap: var(--space-4);">
+<sc-for list="{{mentors}}" as="m" hint-placeholder-count="3">
+<div style="display: flex; gap: var(--space-4); align-items: center;">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.ImageFrame" shape="disc" ratio="1 / 1" alt="[WHAT THE IMAGE SHOWS]" style="width: 96px; flex: 0 0 96px;"></x-import>
+<div style="display: flex; flex-direction: column; gap: var(--space-1); min-width: 0;">
+<p style="margin: 0; font-family: var(--font-serif); font-size: var(--text-lg); line-height: var(--leading-snug); color: var(--text-primary);">{{m.name}}</p>
+<p style="margin: 0; font-size: var(--text-base); font-weight: 400; color: var(--text-muted);">{{m.role}}</p>
+</div>
+</div>
+</sc-for>
+<p style="margin: 0; font-size: var(--text-base); font-weight: 400; color: var(--text-muted);">Mentor names and photos will be added once confirmed.</p>
+</div>
+</div>
+</x-import>
+
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Section" id="program" tone="page" eyebrow="After the open day" title="Apply for the 12-week program" lede="The open day is a sample of the full U-GO AI Program. If you want to keep going, you can apply on the day.">
+<div style="display: flex; flex-direction: column; gap: var(--space-6);">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(3.25rem, 1fr)); gap: var(--space-2);" role="img" aria-label="Twelve weeks, numbered one to twelve">
+<sc-for list="{{weeks}}" as="w" hint-placeholder-count="12">
+<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding: var(--space-3) var(--space-1); border-radius: var(--radius-md); background: var(--surface-card); border: 1px solid var(--border-hairline);">
+<span style="font-family: var(--font-display); font-weight: 900; font-size: var(--text-base); letter-spacing: var(--tracking-label); color: var(--text-muted);">WEEK</span>
+<span style="font-family: var(--font-display); font-weight: 900; font-size: var(--text-xl); line-height: 1; color: var(--text-primary);">{{w.n}}</span>
+</div>
+</sc-for>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: var(--space-4);">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Card" flat="{{yes}}" pad="md">
+<div style="display: flex; flex-direction: column; gap: var(--space-2);">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Eyebrow">Who can apply</x-import>
+<p style="margin: 0; font-size: var(--text-base); font-weight: 400;">[ELIGIBILITY]</p>
+</div>
+</x-import>
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Card" flat="{{yes}}" pad="md">
+<div style="display: flex; flex-direction: column; gap: var(--space-2);">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Eyebrow">Program starts</x-import>
+<p style="margin: 0; font-size: var(--text-base); font-weight: 400;">[PROGRAM START DATE]</p>
+</div>
+</x-import>
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Card" flat="{{yes}}" pad="md">
+<div style="display: flex; flex-direction: column; gap: var(--space-2);">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Eyebrow">Applications close</x-import>
+<p style="margin: 0; font-size: var(--text-base); font-weight: 400;">[APPLICATION DEADLINE]</p>
+</div>
+</x-import>
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Card" flat="{{yes}}" pad="md">
+<div style="display: flex; flex-direction: column; gap: var(--space-2);">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Eyebrow">What the weeks cover</x-import>
+<p style="margin: 0; font-size: var(--text-base); font-weight: 400;">[SYLLABUS SUMMARY]</p>
+</div>
+</x-import>
+</div>
+</div>
+</x-import>
+
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.CTABand" id="reserve" eyebrow="Reserve a place" serif-line="Come for a day. *Leave with something you built.*" body="The open day is free. Places are limited to [NUMBER OF PLACES]. Reserve yours and we will send the date, city and venue as soon as they are confirmed.">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Button" as="a" href="#" size="lg" variant="onColor">Reserve a free place</x-import>
+</x-import>
+
+</main>
+
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.SiteFooter" logo-src="[ADDRESS OF UGO_Logo_horizontal.png AS PLACED]" logo-alt="U-GO University" links="{{footLinks}}" note="ugouniversity.org · [CONTACT EMAIL]"></x-import>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5600}}'>
+class Component extends DCLogic {
+renderVals() {
+return {
+yes: true,
+navLinks: [
+{ label: 'Workshops', href: '#workshops' },
+{ label: 'The day', href: '#day' },
+{ label: 'Mentors', href: '#mentors' },
+{ label: 'The program', href: '#program' }
+],
+footLinks: [
+{ label: 'Workshops', href: '#workshops' },
+{ label: 'The program', href: '#program' },
+{ label: 'Reserve a place', href: '#reserve' }
+],
+stats: [
+{ value: '1', label: 'day on a university campus', tone: 'lightTeal' },
+{ value: '3', label: 'hands-on workshops', tone: 'orange' },
+{ value: '12', label: 'weeks in the program you can apply for', tone: 'cornflower' },
+{ value: '0', label: 'cost to attend: the open day is free', tone: 'pink' }
+],
+steps: [
+{ label: '[TIME]', title: 'Arrive and register', text: 'Collect your badge, find a seat and meet the mentors.', tone: 'lightTeal' },
+{ label: '[TIME]', title: 'Prompting basics', text: 'Workshop 1. Get useful, checkable answers from an AI tool.', tone: 'lightTeal' },
+{ label: '[TIME]', title: 'Build a small app', text: 'Workshop 2. Turn an idea into something that runs.', tone: 'orange' },
+{ label: '[TIME]', title: 'AI for research', text: 'Workshop 3. Find, summarise and question sources.', tone: 'cornflower' },
+{ label: '[TIME]', title: 'Mentors and applications', text: 'Talk to mentors one to one and apply for the 12-week program.', tone: 'pink' }
+],
+mentors: [
+{ name: '[MENTOR NAME]', role: '[ROLE, ORGANISATION]' },
+{ name: '[MENTOR NAME]', role: '[ROLE, ORGANISATION]' },
+{ name: '[MENTOR NAME]', role: '[ROLE, ORGANISATION]' }
+],
+weeks: [1,2,3,4,5,6,7,8,9,10,11,12].map(function (n) { return { n: String(n) }; })
+};
+}
+}
+</script>
+</body>
+</html>

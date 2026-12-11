@@ -1,0 +1,48 @@
+<!doctype html>
+<!-- RECIPE (tested). Replace every [BRACKET] with the person's facts or leave it as a placeholder. Copy this file, change the text, keep the structure. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Two-page handout recipe</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/ugo/tokens.css">
+<link rel="stylesheet" href="ds/ugo/components/bundle.css">
+<script src="ds/ugo/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 816px; height: 1056px; overflow: hidden; background: var(--surface-page); color: var(--text-body); font-family: var(--font-body);">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.PaperPage" size="letter" footer-title="U-GO University · AI skills program · Donor handout" page-number="2">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Section" eyebrow="How the program works" title="Three steps to a working skill">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Timeline" steps="{{steps}}"></x-import>
+</x-import>
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.StatRow" stats="{{stats}}"></x-import>
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.Quote" quote="[A scholar's words, exactly as published on ugouniversity.org, up to 30 words]" name="[NAME]" role="[COUNTRY · FIELD OF STUDY], as published on ugouniversity.org" tone="lightTeal"></x-import>
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.CTABand" serif-line="Make opportunity *as universal as talent*" body="To fund the AI skills program, write to info@ugouniversity.org or give at ugouniversity.org/donate."></x-import>
+</x-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":816,"height":1056}}'>
+class Component extends DCLogic {
+renderVals() {
+return {
+steps: [
+{ title: 'Learn', text: '[WHAT SCHOLARS LEARN FIRST]', tone: 'lightTeal' },
+{ title: 'Practise', text: '[THE HANDS-ON WORK THEY DO]', tone: 'orange' },
+{ title: 'Apply', text: '[WHAT THEY LEAVE ABLE TO DO]', tone: 'cornflower' }
+],
+stats: [
+{ value: '98', unit: '%', label: 'of U-GO scholars advance to the next grade', source: 'Source: U-GO brand package', tone: 'lightTeal' },
+{ value: '6,715', label: 'scholars supported today, on the way to 10,001', source: 'Source: U-GO University, 2026', tone: 'orange' }
+]
+};
+}
+}
+</script>
+</body>
+</html>

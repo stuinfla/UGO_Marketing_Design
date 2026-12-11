@@ -1,0 +1,15 @@
+<!-- @dsCard group="Layout" height=90 subtitle="Logo, links and one action" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SiteHeader — preview</title>
+<style>
+  body { margin: 0; padding: 0; background: var(--surface-page); }
+</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var U = window.UGOUniversityDesignSystem_5d28d6, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(U.SiteHeader, { logoSrc: '../../assets/logos/UGO_Logo_horizontal.png', sticky: false, links: [{ label: 'The day', href: '#day' }, { label: 'Workshops', href: '#workshops' }, { label: 'Mentors', href: '#mentors' }] }, h(U.Button, { size: 'sm' }, 'Reserve a place')));
+</script>
+</body>
+</html>

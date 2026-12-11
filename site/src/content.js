@@ -1,11 +1,11 @@
 // Site copy and data, taken verbatim from the design handoff.
-// Stats are the four approved figures in the brand guide; don't add new ones without a source.
+// Stats are approved figures from the brand guide (FACTS.md); don't add new ones without a source.
 import { photos, profiles } from "./assets.js";
 
+// Number colour is the silhouette's own dark partner (p01 Light Teal -> #0A2E1C).
 export const stats = [
-  { value: "98", caption: "of U-GO scholars advance to the next grade", profile: profiles.p05 },
-  { value: "90", caption: "of a woman's income is invested back into her family", profile: profiles.p04 },
-  { value: "96", caption: "of women in Cambodia do not attend university", profile: profiles.p01 },
+  { value: "98", unit: "%", caption: "of U-GO scholars advance to the next grade", profile: profiles.p01, ink: "#0a2e1c" },
+  { value: "6,715", unit: "", caption: "scholars today, on the way to 10,001", profile: profiles.p01, ink: "#0a2e1c" },
 ];
 
 export const countries = [

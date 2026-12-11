@@ -44,13 +44,13 @@ def smoke_test(out):
     sys.path.insert(0, os.path.join(SKILL, "scripts"))
     from ugo_pptx import Deck
     d = Deck()
-    d.title("Talent is universal,", "opportunity is not.", label="Smoke test")
+    d.title("Talent is universal,", "opportunity is not", label="Smoke test")
     d.section("01", "Where we work")
     d.content("Why it works", ["One", "Two"], label="Our model")
-    d.stats("Our impact", [("98%", "of U-GO scholars advance to the next grade"),
-                           ("90%", "of a woman's income is invested back into her family")])
-    d.quote("Talent is universal, opportunity is not.", "U-GO")
-    d.image("Scholars", os.path.join(SKILL, "assets", "photos", "ph_teal.jpg"))
+    d.stats("Our impact", [("98", "%", "of U-GO scholars advance to the next grade"),
+                           ("6,715", "", "scholars today, on the way to 10,001")])
+    d.quote("Talent is universal, opportunity is not", "U-GO")
+    d.image("Scholars", os.path.join(SKILL, "assets", "profiles", "p01.png"))
     d.closing()
     d.save(os.path.join(out, "smoke.pptx"))
     for name in os.listdir(os.path.join(SKILL, "examples")):

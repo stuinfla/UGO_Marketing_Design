@@ -13,7 +13,7 @@ export function Eyebrow({ children, rule = false, color, style = {}, ...rest }) 
     fontFamily: "var(--font-display)",
     fontWeight: 900,
     textTransform: "uppercase",
-    letterSpacing: "0.14em",
+    letterSpacing: 0,
     fontSize: "13px",
     lineHeight: 1,
     color: color || "var(--text-primary)",

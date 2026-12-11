@@ -16,16 +16,16 @@
   .page:last-child { page-break-after: auto; break-after: auto; }
   .top { display: flex; align-items: center; justify-content: space-between; }
   .top img { height: 9mm; width: auto; }
-  .sitelink { font-family: var(--font-display); font-weight: 900; text-transform: uppercase; letter-spacing: .1em; font-size: 8pt; color: var(--ugo-beige); background: var(--ugo-royal-blue); padding: 2.4mm 4.5mm; border-radius: 999px; text-decoration: none; }
-  .button { display: inline-block; margin-top: 5mm; font-family: var(--font-display); font-weight: 900; text-transform: uppercase; letter-spacing: .08em; font-size: 9.5pt; color: var(--ugo-beige); background: var(--ugo-royal-blue); padding: 3.6mm 6mm; border-radius: 999px; text-decoration: none; }
+  .sitelink { font-family: var(--font-display); font-weight: 900; text-transform: uppercase; font-size: 8pt; color: var(--ugo-light-teal-deep); background: var(--ugo-light-teal); padding: 2.4mm 4.5mm; border-radius: 999px; text-decoration: none; }
+  .button { display: inline-block; margin-top: 5mm; font-family: var(--font-display); font-weight: 900; text-transform: uppercase; font-size: 9.5pt; color: var(--ugo-light-teal-deep); background: var(--ugo-light-teal); padding: 3.6mm 6mm; border-radius: 999px; text-decoration: none; }
   .copy a { color: inherit; text-decoration: underline; text-decoration-color: var(--ugo-dark-teal); }
-  .pageno { font-family: var(--font-display); font-weight: 900; text-transform: uppercase; letter-spacing: .14em; font-size: 8pt; color: var(--text-muted); }
+  .pageno { font-family: var(--font-display); font-weight: 900; text-transform: uppercase; font-size: 8pt; color: var(--text-muted); }
 
-  .eyebrow { display: flex; align-items: center; gap: 3mm; font-family: var(--font-display); font-weight: 900; text-transform: uppercase; letter-spacing: .14em; font-size: 8.5pt; color: var(--ugo-dark-teal); }
+  .eyebrow { display: flex; align-items: center; gap: 3mm; font-family: var(--font-display); font-weight: 900; text-transform: uppercase; font-size: 8.5pt; color: var(--text-muted); }
   .eyebrow::before { content: ""; width: 8mm; height: .6mm; background: currentColor; }
-  h1 { font-family: var(--font-serif); font-weight: 400; text-transform: none; letter-spacing: 0; font-size: 32pt; line-height: 1.02; color: var(--ugo-royal-blue); margin: 4mm 0 0; }
-  h2 { font-family: var(--font-display); font-weight: 900; text-transform: uppercase; font-size: 15pt; letter-spacing: .01em; line-height: 1; color: var(--ugo-royal-blue); margin: 0 0 3mm; }
-  h3 { font-family: var(--font-display); font-weight: 900; text-transform: uppercase; font-size: 9pt; letter-spacing: .08em; color: var(--ugo-royal-blue); margin: 0 0 1.5mm; }
+  h1 { font-family: var(--font-serif); font-weight: 400; text-transform: none; font-size: 32pt; line-height: 1.02; color: var(--ugo-royal-blue); margin: 4mm 0 0; }
+  h2 { font-family: var(--font-display); font-weight: 900; text-transform: uppercase; font-size: 15pt; line-height: 1; color: var(--ugo-royal-blue); margin: 0 0 3mm; }
+  h3 { font-family: var(--font-display); font-weight: 900; text-transform: uppercase; font-size: 9pt; color: var(--ugo-royal-blue); margin: 0 0 1.5mm; }
   p, li { font-family: var(--font-body); font-weight: 400; font-size: 10.5pt; line-height: 1.45; color: var(--text-body); margin: 0; max-width: none; }
   .lead { font-weight: 200; font-size: 13pt; line-height: 1.45; margin-top: 4mm; max-width: 120mm; }
   a { color: var(--ugo-royal-blue); text-decoration: underline; text-decoration-color: var(--ugo-dark-teal); }
@@ -33,11 +33,11 @@
 
   /* the copy-paste boxes */
   .copy {
-    background: var(--ugo-white); border-radius: 4mm; box-shadow: 0 1.5mm 5mm rgba(28,59,64,.08);
-    border-left: 0; padding: 4mm 5mm; margin: 2.5mm 0 0;
+    background: var(--ugo-beige); border: .3mm solid var(--border-strong); border-radius: 4mm;
+    padding: 4mm 5mm; margin: 2.5mm 0 0;
     font-family: var(--font-body); font-weight: 400; font-size: 10.5pt; line-height: 1.45; color: var(--ugo-royal-blue);
   }
-  .copy .label { display: block; font-family: var(--font-display); font-weight: 900; text-transform: uppercase; letter-spacing: .12em; font-size: 7pt; color: var(--ugo-dark-teal); margin-bottom: 1.2mm; }
+  .copy .label { display: block; font-family: var(--font-display); font-weight: 900; text-transform: uppercase; font-size: 7pt; color: var(--text-muted); margin-bottom: 1.2mm; }
   .copy.big { font-size: 13pt; padding: 6mm 6mm; border: .5mm solid var(--ugo-light-teal); }
 
   /* page 1 */
@@ -46,15 +46,14 @@
   .hero .sil { position: absolute; right: -10mm; top: 0; height: 58mm; }
   .hero .sil2 { position: absolute; right: 20mm; top: 14mm; height: 44mm; }
   .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin-top: 8mm; }
-  .step { background: var(--ugo-white); border-radius: 4mm; padding: 5mm; box-shadow: 0 1.5mm 5mm rgba(28,59,64,.08); }
-  .num { font-family: var(--font-display); font-weight: 900; font-size: 22pt; line-height: 1; color: var(--ugo-dark-teal); margin-bottom: 2mm; }
-  .band { margin: auto -17mm -14mm; background: var(--ugo-royal-blue); padding: 9mm 17mm 10mm; position: relative; overflow: hidden; }
-  .band p { color: var(--ugo-beige); }
-  .band h2 { color: var(--ugo-beige); }
-  .band .ghost { position: absolute; right: -10mm; top: -14mm; height: 80mm; opacity: .14; }
+  .step { background: var(--ugo-beige); border: .3mm solid var(--border-strong); border-radius: 4mm; padding: 5mm; }
+  .num { font-family: var(--font-display); font-weight: 900; font-size: 22pt; line-height: 1; color: var(--ugo-royal-blue); margin-bottom: 2mm; }
+  .band { margin: auto 0 0; background: var(--ugo-light-teal); border-radius: 5mm; padding: 8mm 9mm 9mm; position: relative; overflow: hidden; }
+  .band p { color: var(--ugo-light-teal-deep); }
+  .band h2 { color: var(--ugo-light-teal-deep); }
   .band .tips { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm 8mm; margin-top: 3mm; }
-  .band b { color: var(--ugo-light-teal); }
-  .band a { color: var(--ugo-beige); text-decoration-color: var(--ugo-light-teal); }
+  .band b { color: var(--ugo-light-teal-deep); }
+  .band a { color: var(--ugo-light-teal-deep); text-decoration-color: var(--ugo-light-teal-deep); }
 
   /* page 2 */
   .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5mm 5mm; margin-top: 4mm; }
@@ -63,11 +62,11 @@
 
   /* page 3 */
   .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm 8mm; margin-top: 5mm; }
-  .card { background: var(--ugo-white); border-radius: 4mm; padding: 5mm; box-shadow: 0 1.5mm 5mm rgba(28,59,64,.08); }
+  .card { background: var(--ugo-beige); border: .3mm solid var(--border-strong); border-radius: 4mm; padding: 5mm; }
   .card p + p { margin-top: 2mm; }
   ol { margin: 0; padding-left: 4.5mm; }
   ol li + li { margin-top: 1mm; }
-  .swatches { display: flex; gap: 1.6mm; margin-top: 2.5mm; }
+  .swatches { display: flex; flex-wrap: wrap; gap: 2mm 1.6mm; margin-top: 2.5mm; }
   .sw { width: 10.6mm; }
   .sw i { display: block; height: 9mm; border-radius: 2mm; border: .3mm solid rgba(28,59,64,.12); }
   .sw span { display: block; font-family: var(--font-body); font-weight: 400; font-size: 6.5pt; color: var(--text-muted); margin-top: 1mm; line-height: 1.2; }
@@ -108,12 +107,11 @@
   <p class="note">Change “a 6-slide PowerPoint about our Nepal programme” to anything: see page 2 for ready-made lines.</p>
 
   <div class="band">
-    <img class="ghost" src="../../project/assets/profiles/inv06.png" alt="">
     <h2>Good to know</h2>
     <div class="tips">
       <p><b>Can't open links?</b> Turn on web search in that chat and paste the line again.</p>
       <p><b>Using Claude?</b> Turn on Settings → Capabilities → <i>Code execution and file creation</i> so it can make files.</p>
-      <p><b>Want changes?</b> Just ask in the same chat: “shorter”, “add a slide on costs”, “make the title slide Royal Blue”.</p>
+      <p><b>Want changes?</b> Just ask in the same chat: “shorter”, “add a slide on costs”, “make orange the lead colour”.</p>
       <p><b>Check the facts.</b> If the AI adds names, programmes or numbers it found online, confirm them with the U-GO team before sharing.</p>
     </div>
   </div>
@@ -198,18 +196,21 @@
     </div>
   </div>
 
-  <div class="cols" style="margin-top:7mm;grid-template-columns:1.25fr 1fr">
+  <div class="cols" style="margin-top:4mm;grid-template-columns:1.25fr 1fr">
     <div>
       <h3>The brand at a glance</h3>
+      <p style="font-size:8.5pt;margin-top:1mm">Beige is the only background. Colour comes as blocks, with text in that colour's dark partner.</p>
       <div class="swatches">
         <div class="sw"><i style="background:#F1F1EC"></i><span>Beige<br>#F1F1EC</span></div>
-        <div class="sw"><i style="background:#1C3B40"></i><span>Royal Blue<br>#1C3B40</span></div>
+        <div class="sw"><i style="background:#1C3B40"></i><span>Dark Teal (dark)<br>#1C3B40</span></div>
         <div class="sw"><i style="background:#4F9EB0"></i><span>Dark Teal<br>#4F9EB0</span></div>
         <div class="sw"><i style="background:#80DEBA"></i><span>Light Teal<br>#80DEBA</span></div>
         <div class="sw"><i style="background:#BAD626"></i><span>Lime<br>#BAD626</span></div>
         <div class="sw"><i style="background:#FFBA29"></i><span>Orange<br>#FFBA29</span></div>
         <div class="sw"><i style="background:#94B2FF"></i><span>Cornflower<br>#94B2FF</span></div>
         <div class="sw"><i style="background:#FFA3E5"></i><span>Pink<br>#FFA3E5</span></div>
+        <div class="sw"><i style="background:#477DE8"></i><span>Royal Blue<br>#477DE8</span></div>
+        <div class="sw"><i style="background:#6B7D08"></i><span>Dark Green<br>#6B7D08</span></div>
       </div>
     </div>
     <div class="fonts">

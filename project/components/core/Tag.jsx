@@ -14,8 +14,10 @@ const TONES = {
   orange: "var(--ugo-orange)",
   cornflower: "var(--ugo-cornflower)",
   darkGreen: "var(--ugo-dark-green)",
-  royalBlue: "var(--ugo-royal-blue)",
+  royalBlue: "var(--ugo-blue)",
+  blue: "var(--ugo-blue)",
 };
+const TAG_INK = { pink: "#331c2e", lightTeal: "#0a2e1c", lime: "#242905", orange: "#30210a", cornflower: "#262b3b", darkTeal: "#1c3b40", darkGreen: "#292b08", royalBlue: "#12213b", blue: "#12213b", beige: "#1c3b40", ink: "#1c3b40" };
 
 export function Tag({ children, tone = "darkTeal", dot = false, solid = false, style = {}, ...rest }) {
   const hue = TONES[tone] || tone;
@@ -31,7 +33,7 @@ export function Tag({ children, tone = "darkTeal", dot = false, solid = false, s
     padding: dot ? "0" : "6px 13px",
     borderRadius: "var(--radius-pill)",
     background: dot ? "transparent" : solid ? hue : "transparent",
-    color: dot ? "var(--text-body)" : solid ? "var(--ugo-royal-blue)" : "var(--text-primary)",
+    color: dot ? "var(--text-body)" : solid ? TAG_INK[tone] || "#1c3b40" : "var(--text-primary)",
     border: dot || solid ? "none" : `1.5px solid ${hue}`,
     whiteSpace: "nowrap",
     ...style,

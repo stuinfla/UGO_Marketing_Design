@@ -64,11 +64,12 @@
 :root {
   /* ---- Canvas ---- */
   --ugo-beige:            #f1f1ec;   /* Background Beige — the default page surface */
-  --ugo-white:           #ffffff;
+  --ugo-white:           #ffffff;   /* never used: no white backgrounds, cards or type (Brand Guidelines) */
   --ugo-black:           #14201f;   /* near-black ink, warmed toward the teal */
 
   /* ---- Vibrant palette (the "light" cuts) ---- */
-  --ugo-royal-blue:      #1c3b40;   /* deep teal-navy — PRIMARY brand ink */
+  --ugo-royal-blue:      #1c3b40;   /* Dark Teal (dark): the default ink. Historical name; real Royal Blue is --ugo-blue */
+  --ugo-blue:            #477de8;   /* Royal Blue (light palette), partner #12213b */
   --ugo-dark-teal:       #4f9eb0;
   --ugo-light-teal:      #80deba;
   --ugo-dark-green:      #6b7d08;   /* olive */
@@ -77,7 +78,7 @@
   --ugo-cornflower:      #94b2ff;
   --ugo-pink:            #ffa3e5;
 
-  /* ---- Deep palette (the "dark" cuts — backgrounds, deep type) ---- */
+  /* ---- Dark palette: each light colour's partner, for type on that colour. Never backgrounds ---- */
   --ugo-royal-blue-deep: #12213b;
   --ugo-dark-teal-deep:  #1c3b40;
   --ugo-light-teal-deep: #0a2e1c;
@@ -91,13 +92,13 @@
      Semantic aliases — reference THESE in product code.
      ============================================================ */
   --surface-page:        var(--ugo-beige);
-  --surface-card:        var(--ugo-white);
-  --surface-ink:         var(--ugo-royal-blue);   /* dark sections / footers */
+  --surface-card:        var(--ugo-beige);    /* cards are Beige with a hairline */
+  --surface-ink:         var(--ugo-royal-blue);   /* buttons and small pills only */
   --surface-sunken:      #e7e7e0;                  /* beige, one step down */
 
   --text-primary:        var(--ugo-royal-blue);   /* headings, logo, nav */
   --text-body:           #34403f;                  /* David body copy */
-  --text-muted:          #6f7a79;
+  --text-muted:          #586362;
   --text-on-dark:        var(--ugo-beige);
   --text-on-color:       var(--ugo-royal-blue);
 
@@ -129,7 +130,7 @@
 /* ============================================================
    U-GO University — Typography tokens
    Three voices:
-   • MD IO   — display. ALL CAPS, tight tracking. Headlines, nav,
+   • MD IO   — display. ALL CAPS, never tracked. Headlines, nav,
                logo, big stat numbers, section labels.
    • Simula  — serif. Sentence case (often italic). Editorial
                headlines, scholar names, pull quotes.
@@ -166,8 +167,8 @@
   --leading-body:   1.55;  /* paragraphs */
 
   /* ---- Tracking ---- */
-  --tracking-display: 0.005em;  /* MD IO is already tight; barely positive */
-  --tracking-label:   0.12em;   /* spaced small-caps nav / eyebrows */
+  --tracking-display: 0;   /* Brand Guidelines: never change tracking */
+  --tracking-label:   0;
   --tracking-body:    0;
 }
 

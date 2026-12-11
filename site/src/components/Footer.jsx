@@ -19,12 +19,12 @@ export function Footer({ onNav }) {
     <footer className="site-footer">
       <div className="top">
         <div>
-          <div style={{ ...label, letterSpacing: "0.08em", fontSize: 14 }}>Get in touch:</div>
+          <div style={{ ...label, fontSize: 14 }}>Get in touch:</div>
           <a
-            href="mailto:contact@ugouniversity.org"
-            style={{ ...label, letterSpacing: "0.04em", fontSize: "clamp(17px, 4vw, 22px)", display: "block", marginTop: 6, overflowWrap: "anywhere" }}
+            href="mailto:info@ugouniversity.org"
+            style={{ ...label, fontSize: "clamp(17px, 4vw, 22px)", display: "block", marginTop: 6, overflowWrap: "anywhere" }}
           >
-            contact@ugouniversity.org
+            info@ugouniversity.org
           </a>
           <nav aria-label="Footer" style={{ display: "flex", flexDirection: "column", gap: 3, marginTop: 28 }}>
             {LINKS.map(([text, route]) => (

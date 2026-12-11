@@ -1,0 +1,15 @@
+<!-- @dsCard group="Data" height=280 subtitle="A real table with caption and source" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>DataTable — preview</title>
+<style>
+  body { margin: 0; padding: 24px 28px; background: var(--surface-page); }
+</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var U = window.UGOUniversityDesignSystem_5d28d6, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(U.DataTable, { caption: 'Women who do not attend university', columns: ['Country', 'Share'], numeric: [1], rows: [['Cambodia', '96%'], ['Nepal', '48%']], source: 'U-GO brand package' }));
+</script>
+</body>
+</html>

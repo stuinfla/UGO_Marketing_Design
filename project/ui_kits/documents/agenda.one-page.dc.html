@@ -1,0 +1,148 @@
+<!doctype html>
+<!-- RECIPE (tested): an agenda, schedule or itinerary on ONE US Letter page. Holds about 20 rows in two columns (12 on the left, 8 plus a notes block on the right).
+     Replace every [BRACKET]. Add or remove rows and days; keep the sizes. If it will not fit, add a second page with the same layout: never shrink the type. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agenda recipe</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/ugo/tokens.css">
+<link rel="stylesheet" href="ds/ugo/components/bundle.css">
+<script src="ds/ugo/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 816px; height: 1056px; overflow: hidden; background: var(--surface-page); color: var(--text-body); font-family: var(--font-body);">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.PaperPage" size="letter" footer-title="[EVENT NAME] · [MONTH YEAR]" page-number="1">
+<div style="display: flex; justify-content: center;">
+<img src="[ADDRESS OF UGO_Logo_horizontal.png AS PLACED]" alt="U-GO University" style="height: 90px; width: auto;">
+</div>
+<div style="display: grid; grid-template-columns: 1fr 150px; gap: 24px; align-items: center;">
+<div style="display: flex; flex-direction: column; gap: 8px;">
+<h1 style="margin: 0; font-family: var(--font-display); font-weight: 900; font-size: 44px; line-height: 1; text-transform: uppercase; color: var(--text-primary);">[EVENT NAME]</h1>
+<p style="margin: 0; font-family: var(--font-serif); font-size: 22px; line-height: 1.2; color: var(--text-primary);">[One Simula line: the purpose of the event]</p>
+<p style="margin: 0; font-family: var(--font-display); font-weight: 900; font-size: 12px; text-transform: uppercase; color: var(--text-muted);">[PLACE] · [DATES]</p>
+</div>
+<img src="[ADDRESS OF assets/profiles/p01.png AS PLACED]" alt="" style="width: 150px; height: 150px; object-fit: contain;">
+</div>
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: start; font-weight: 400;">
+<div style="display: flex; flex-direction: column; gap: 20px;">
+<section style="break-inside: avoid; display: flex; flex-direction: column;">
+<div style="display: flex; align-items: center; gap: 12px; padding-bottom: 8px;">
+<span style="display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 999px; background: var(--ugo-light-teal); color: #0a2e1c; font-family: var(--font-display); font-weight: 900; font-size: 14px;">01</span>
+<h2 style="margin: 0; font-family: var(--font-display); font-weight: 900; font-size: 17px; line-height: 1; text-transform: uppercase; color: var(--text-primary);">[DAY, DATE]</h2>
+</div>
+<div style="display: grid; grid-template-columns: 118px 1fr; gap: 14px; padding: 6px 0; border-top: 1px solid var(--border-hairline);">
+<p style="margin: 0; font-size: 13px; line-height: 1.35; color: var(--text-primary); font-variant-numeric: tabular-nums;">[TIME]</p>
+<div><p style="margin: 0; font-size: 14px; line-height: 1.35; color: var(--text-primary);">[SESSION OR ACTIVITY]</p><p style="margin: 0; font-size: 12px; line-height: 1.35; color: var(--text-muted);">[Place or one-line note]</p></div>
+</div>
+<div style="display: grid; grid-template-columns: 118px 1fr; gap: 14px; padding: 6px 0; border-top: 1px solid var(--border-hairline);">
+<p style="margin: 0; font-size: 13px; line-height: 1.35; color: var(--text-primary); font-variant-numeric: tabular-nums;">[TIME]</p>
+<div><p style="margin: 0; font-size: 14px; line-height: 1.35; color: var(--text-primary);">[SESSION OR ACTIVITY]</p></div>
+</div>
+<div style="display: grid; grid-template-columns: 118px 1fr; gap: 14px; padding: 6px 0; border-top: 1px solid var(--border-hairline);">
+<p style="margin: 0; font-size: 13px; line-height: 1.35; color: var(--text-primary); font-variant-numeric: tabular-nums;">[TIME]</p>
+<div><p style="margin: 0; font-size: 14px; line-height: 1.35; color: var(--text-primary);">[SESSION OR ACTIVITY]</p><p style="margin: 0; font-size: 12px; line-height: 1.35; color: var(--text-muted);">[Place or one-line note]</p></div>
+</div>
+<div style="display: grid; grid-template-columns: 118px 1fr; gap: 14px; padding: 6px 0; border-top: 1px solid var(--border-hairline);">
+<p style="margin: 0; font-size: 13px; line-height: 1.35; color: var(--text-primary); font-variant-numeric: tabular-nums;">[TIME]</p>
+<div><p style="margin: 0; font-size: 14px; line-height: 1.35; color: var(--text-primary);">[SESSION OR ACTIVITY]</p></div>
+</div>
+<div style="display: grid; grid-template-columns: 118px 1fr; gap: 14px; padding: 6px 0; border-top: 1px solid var(--border-hairline);">
+<p style="margin: 0; font-size: 13px; line-height: 1.35; color: var(--text-primary); font-variant-numeric: tabular-nums;">[TIME]</p>
+<div><p style="margin: 0; font-size: 14px; line-height: 1.35; color: var(--text-primary);">[SESSION OR ACTIVITY]</p><p style="margin: 0; font-size: 12px; line-height: 1.35; color: var(--text-muted);">[Place or one-line note]</p></div>
+</div>
+</section>
+<section style="break-inside: avoid; display: flex; flex-direction: column;">
+<div style="display: flex; align-items: center; gap: 12px; padding-bottom: 8px;">
+<span style="display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 999px; background: var(--ugo-light-teal); color: #0a2e1c; font-family: var(--font-display); font-weight: 900; font-size: 14px;">02</span>
+<h2 style="margin: 0; font-family: var(--font-display); font-weight: 900; font-size: 17px; line-height: 1; text-transform: uppercase; color: var(--text-primary);">[DAY, DATE]</h2>
+</div>
+<div style="display: grid; grid-template-columns: 118px 1fr; gap: 14px; padding: 6px 0; border-top: 1px solid var(--border-hairline);">
+<p style="margin: 0; font-size: 13px; line-height: 1.35; color: var(--text-primary); font-variant-numeric: tabular-nums;">[TIME]</p>
+<div><p style="margin: 0; font-size: 14px; line-height: 1.35; color: var(--text-primary);">[SESSION OR ACTIVITY]</p><p style="margin: 0; font-size: 12px; line-height: 1.35; color: var(--text-muted);">[Place or one-line note]</p></div>
+</div>
+<div style="display: grid; grid-template-columns: 118px 1fr; gap: 14px; padding: 6px 0; border-top: 1px solid var(--border-hairline);">
+<p style="margin: 0; font-size: 13px; line-height: 1.35; color: var(--text-primary); font-variant-numeric: tabular-nums;">[TIME]</p>
+<div><p style="margin: 0; font-size: 14px; line-height: 1.35; color: var(--text-primary);">[SESSION OR ACTIVITY]</p></div>
+</div>
+<div style="display: grid; grid-template-columns: 118px 1fr; gap: 14px; padding: 6px 0; border-top: 1px solid var(--border-hairline);">
+<p style="margin: 0; font-size: 13px; line-height: 1.35; color: var(--text-primary); font-variant-numeric: tabular-nums;">[TIME]</p>
+<div><p style="margin: 0; font-size: 14px; line-height: 1.35; color: var(--text-primary);">[SESSION OR ACTIVITY]</p><p style="margin: 0; font-size: 12px; line-height: 1.35; color: var(--text-muted);">[Place or one-line note]</p></div>
+</div>
+<div style="display: grid; grid-template-columns: 118px 1fr; gap: 14px; padding: 6px 0; border-top: 1px solid var(--border-hairline);">
+<p style="margin: 0; font-size: 13px; line-height: 1.35; color: var(--text-primary); font-variant-numeric: tabular-nums;">[TIME]</p>
+<div><p style="margin: 0; font-size: 14px; line-height: 1.35; color: var(--text-primary);">[SESSION OR ACTIVITY]</p></div>
+</div>
+<div style="display: grid; grid-template-columns: 118px 1fr; gap: 14px; padding: 6px 0; border-top: 1px solid var(--border-hairline);">
+<p style="margin: 0; font-size: 13px; line-height: 1.35; color: var(--text-primary); font-variant-numeric: tabular-nums;">[TIME]</p>
+<div><p style="margin: 0; font-size: 14px; line-height: 1.35; color: var(--text-primary);">[SESSION OR ACTIVITY]</p><p style="margin: 0; font-size: 12px; line-height: 1.35; color: var(--text-muted);">[Place or one-line note]</p></div>
+</div>
+<div style="display: grid; grid-template-columns: 118px 1fr; gap: 14px; padding: 6px 0; border-top: 1px solid var(--border-hairline);">
+<p style="margin: 0; font-size: 13px; line-height: 1.35; color: var(--text-primary); font-variant-numeric: tabular-nums;">[TIME]</p>
+<div><p style="margin: 0; font-size: 14px; line-height: 1.35; color: var(--text-primary);">[SESSION OR ACTIVITY]</p></div>
+</div>
+<div style="display: grid; grid-template-columns: 118px 1fr; gap: 14px; padding: 6px 0; border-top: 1px solid var(--border-hairline);">
+<p style="margin: 0; font-size: 13px; line-height: 1.35; color: var(--text-primary); font-variant-numeric: tabular-nums;">[TIME]</p>
+<div><p style="margin: 0; font-size: 14px; line-height: 1.35; color: var(--text-primary);">[SESSION OR ACTIVITY]</p><p style="margin: 0; font-size: 12px; line-height: 1.35; color: var(--text-muted);">[Place or one-line note]</p></div>
+</div>
+</section>
+</div>
+<div style="display: flex; flex-direction: column; gap: 20px;">
+<section style="break-inside: avoid; display: flex; flex-direction: column;">
+<div style="display: flex; align-items: center; gap: 12px; padding-bottom: 8px;">
+<span style="display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 999px; background: var(--ugo-light-teal); color: #0a2e1c; font-family: var(--font-display); font-weight: 900; font-size: 14px;">03</span>
+<h2 style="margin: 0; font-family: var(--font-display); font-weight: 900; font-size: 17px; line-height: 1; text-transform: uppercase; color: var(--text-primary);">[DAY, DATE]</h2>
+</div>
+<div style="display: grid; grid-template-columns: 118px 1fr; gap: 14px; padding: 6px 0; border-top: 1px solid var(--border-hairline);">
+<p style="margin: 0; font-size: 13px; line-height: 1.35; color: var(--text-primary); font-variant-numeric: tabular-nums;">[TIME]</p>
+<div><p style="margin: 0; font-size: 14px; line-height: 1.35; color: var(--text-primary);">[SESSION OR ACTIVITY]</p><p style="margin: 0; font-size: 12px; line-height: 1.35; color: var(--text-muted);">[Place or one-line note]</p></div>
+</div>
+<div style="display: grid; grid-template-columns: 118px 1fr; gap: 14px; padding: 6px 0; border-top: 1px solid var(--border-hairline);">
+<p style="margin: 0; font-size: 13px; line-height: 1.35; color: var(--text-primary); font-variant-numeric: tabular-nums;">[TIME]</p>
+<div><p style="margin: 0; font-size: 14px; line-height: 1.35; color: var(--text-primary);">[SESSION OR ACTIVITY]</p></div>
+</div>
+<div style="display: grid; grid-template-columns: 118px 1fr; gap: 14px; padding: 6px 0; border-top: 1px solid var(--border-hairline);">
+<p style="margin: 0; font-size: 13px; line-height: 1.35; color: var(--text-primary); font-variant-numeric: tabular-nums;">[TIME]</p>
+<div><p style="margin: 0; font-size: 14px; line-height: 1.35; color: var(--text-primary);">[SESSION OR ACTIVITY]</p><p style="margin: 0; font-size: 12px; line-height: 1.35; color: var(--text-muted);">[Place or one-line note]</p></div>
+</div>
+<div style="display: grid; grid-template-columns: 118px 1fr; gap: 14px; padding: 6px 0; border-top: 1px solid var(--border-hairline);">
+<p style="margin: 0; font-size: 13px; line-height: 1.35; color: var(--text-primary); font-variant-numeric: tabular-nums;">[TIME]</p>
+<div><p style="margin: 0; font-size: 14px; line-height: 1.35; color: var(--text-primary);">[SESSION OR ACTIVITY]</p></div>
+</div>
+<div style="display: grid; grid-template-columns: 118px 1fr; gap: 14px; padding: 6px 0; border-top: 1px solid var(--border-hairline);">
+<p style="margin: 0; font-size: 13px; line-height: 1.35; color: var(--text-primary); font-variant-numeric: tabular-nums;">[TIME]</p>
+<div><p style="margin: 0; font-size: 14px; line-height: 1.35; color: var(--text-primary);">[SESSION OR ACTIVITY]</p><p style="margin: 0; font-size: 12px; line-height: 1.35; color: var(--text-muted);">[Place or one-line note]</p></div>
+</div>
+<div style="display: grid; grid-template-columns: 118px 1fr; gap: 14px; padding: 6px 0; border-top: 1px solid var(--border-hairline);">
+<p style="margin: 0; font-size: 13px; line-height: 1.35; color: var(--text-primary); font-variant-numeric: tabular-nums;">[TIME]</p>
+<div><p style="margin: 0; font-size: 14px; line-height: 1.35; color: var(--text-primary);">[SESSION OR ACTIVITY]</p></div>
+</div>
+<div style="display: grid; grid-template-columns: 118px 1fr; gap: 14px; padding: 6px 0; border-top: 1px solid var(--border-hairline);">
+<p style="margin: 0; font-size: 13px; line-height: 1.35; color: var(--text-primary); font-variant-numeric: tabular-nums;">[TIME]</p>
+<div><p style="margin: 0; font-size: 14px; line-height: 1.35; color: var(--text-primary);">[SESSION OR ACTIVITY]</p><p style="margin: 0; font-size: 12px; line-height: 1.35; color: var(--text-muted);">[Place or one-line note]</p></div>
+</div>
+</section>
+<section style="break-inside: avoid; background: var(--ugo-light-teal); color: #0a2e1c; border-radius: var(--radius-lg); padding: 14px 16px;">
+<p style="margin: 0 0 4px; font-family: var(--font-display); font-weight: 900; font-size: 12px; letter-spacing: 0; text-transform: uppercase;">[TRAVEL OR NOTES]</p>
+<p style="margin: 0; font-size: 13px; line-height: 1.4;">[Two or three short lines: arrivals, departures, what to bring.]</p>
+</section>
+</div>
+</div>
+</x-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":816,"height":1056}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

@@ -1,22 +1,21 @@
-<!-- @dsCard group="Type" viewport="700x300" name="Display — MD IO" subtitle="Headlines, nav, logo, stat numbers — ALL CAPS" -->
+<!-- @dsCard group="Type" viewport="700x300" name="Headlines: MD IO" subtitle="MD IO Black, all caps, never sentence case, never tracked" -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../components/bundle.css">
 <style>
-  body { margin: 0; padding: 32px 36px; background: var(--surface-page); }
-  .row { display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; }
-  .tag { font-family: var(--font-body); font-weight: 400; font-size: 12px; color: var(--text-muted); text-transform: none; letter-spacing: 0; }
-  .big { font-family: var(--font-display); font-weight: 900; text-transform: uppercase; color: var(--text-primary); line-height: 0.95; letter-spacing: 0.005em; margin: 0; }
+  body { margin: 0; padding: 26px 32px; background: var(--surface-page); color: var(--text-body); font-family: var(--font-body); }
+  .note { font-family: var(--font-body); font-weight: 400; font-size: 12px; line-height: 1.4; color: var(--text-muted); margin: 12px 0 0; }
+  .lab { font-family: var(--font-body); font-weight: 400; font-size: 12px; color: var(--text-body); margin: 6px 0 0; }
+  .hex { font-family: var(--font-display); font-weight: 900; font-size: 11px; color: var(--text-muted); margin: 2px 0 0; text-transform: uppercase; }
+  .big{font-family:var(--font-display);font-weight:900;text-transform:uppercase;color:#1C3B40;line-height:0.95;margin:0}
 </style>
 </head>
 <body>
-  <p class="big" style="font-size: 72px;">U-GO</p>
-  <p class="big" style="font-size: 40px; margin-top: 14px;">Talent is universal</p>
-  <div class="row" style="margin-top: 18px;">
-    <span class="big" style="font-size: 22px; letter-spacing: 0.12em;">MEET THE SCHOLARS</span>
-    <span class="tag">MD IO Black · uppercase · tracking 0.12em for labels</span>
-  </div>
+<p class="big" style="font-size:64px">10,001 scholars</p>
+<p class="big" style="font-size:96px;margin-top:10px">98<span style="font-size:48px;vertical-align:top">%</span></p>
+<p class="note">Zeros print plain (no dot). % and $ at half the size of the number. Labels and eyebrows are MD IO too, at normal letter spacing.</p>
 </body>
 </html>

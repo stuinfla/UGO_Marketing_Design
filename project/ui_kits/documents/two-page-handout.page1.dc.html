@@ -1,0 +1,42 @@
+<!doctype html>
+<!-- RECIPE (tested). Replace every [BRACKET] with the person's facts or leave it as a placeholder. Copy this file, change the text, keep the structure. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Two-page handout recipe</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/ugo/tokens.css">
+<link rel="stylesheet" href="ds/ugo/components/bundle.css">
+<script src="ds/ugo/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 816px; height: 1056px; overflow: hidden; background: var(--surface-page); color: var(--text-body); font-family: var(--font-body);">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.PaperPage" size="letter" footer-title="U-GO University · AI skills program · Donor handout" page-number="1">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.DocCover" eyebrow="AI skills program · Donor handout" title="AI skills for every scholar" subtitle="Talent is universal, *opportunity is not*" meta="Prepared for donors · [DATE] · ugouniversity.org" logo-src="[ADDRESS OF UGO_Logo_horizontal.png AS PLACED]" logo-alt="U-GO University"></x-import>
+<div style="display: grid; grid-template-columns: 4fr 7fr; gap: 28px; align-items: center; margin-top: 8px;">
+<div style="display: flex; flex-direction: column; gap: 18px;">
+<p style="margin: 0; font-family: var(--font-display); font-weight: 900; font-size: 13px; letter-spacing: 0; text-transform: uppercase; color: var(--text-primary);">The short version</p>
+<p style="margin: 0; font-family: var(--font-serif); font-size: 22px; line-height: 1.25; color: var(--text-primary);">[THE ONE THING A BUSY READER MUST KNOW, IN ONE SENTENCE.]</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.5;">[SECOND POINT, ONE SENTENCE, WITH A REAL FIGURE.]</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.5;">[THIRD POINT: WHAT YOU ARE ASKING FOR.]</p>
+</div>
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.ImageFrame" src="[ADDRESS OF THE GENERATED COVER IMAGE]" alt="[WHAT THE IMAGE SHOWS]" ratio="1 / 1" shape="silhouette" mask-src="[ADDRESS OF assets/profiles/p03.png AS PLACED]" eager="{{yes}}" caption="Illustrative image"></x-import>
+</div>
+</x-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":816,"height":1056}}'>
+class Component extends DCLogic {
+renderVals() {
+return { yes: true };
+}
+}
+</script>
+</body>
+</html>

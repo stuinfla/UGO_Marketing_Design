@@ -1,0 +1,15 @@
+<!-- @dsCard group="Documents" height=1080 subtitle="A Letter page with margins and a footer" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PaperPage — preview</title>
+<style>
+  body { margin: 0; padding: 0; background: var(--surface-page); }
+</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var U = window.UGOUniversityDesignSystem_5d28d6, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(U.PaperPage, { footerTitle: 'U-GO AI Program · Donor handout', pageNumber: 2 }, h(U.Section, { eyebrow: 'The short version', title: 'Twelve weeks, three parts' }, h(U.Callout, { title: 'Key points' }, h('p', null, 'The three or four things a busy reader must know.'))), h(U.StatRow, { stats: [{ value: '12', label: 'weeks' }, { value: '3', label: 'parts' }, { value: '[COST]', label: 'funds one scholar' }] }), h(U.Timeline, { steps: [{ title: 'Foundations', text: '[DETAIL]' }, { title: 'Build', text: '[DETAIL]' }, { title: 'Portfolio', text: '[DETAIL]' }] }), h(U.Prose, null, h('h2', null, 'Mentors from industry'), h('p', { className: 'ugo-standfirst' }, 'A Simula standfirst opens the section.'), h('p', null, 'Body copy at 12pt on paper, in one comfortable column.'))));
+</script>
+</body>
+</html>

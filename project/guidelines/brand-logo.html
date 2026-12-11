@@ -1,18 +1,20 @@
-<!-- @dsCard group="Brand" viewport="700x300" name="Logo" subtitle="Profile mark + MD IO wordmark — on beige and on ink" -->
+<!-- @dsCard group="Brand" viewport="700x300" name="Logo" subtitle="The logo as supplied, on Beige, top centre or bottom right, about 1/6 of the diagonal" -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../components/bundle.css">
 <style>
-  body { margin: 0; background: var(--surface-page); display: grid; grid-template-columns: 1fr 1fr; }
-  .pane { padding: 40px; display: flex; align-items: center; justify-content: center; min-height: 220px; }
-  .pane.ink { background: var(--ugo-royal-blue); }
-  img { width: 78%; max-width: 260px; height: auto; }
+  body { margin: 0; padding: 26px 32px; background: var(--surface-page); color: var(--text-body); font-family: var(--font-body); }
+  .note { font-family: var(--font-body); font-weight: 400; font-size: 12px; line-height: 1.4; color: var(--text-muted); margin: 12px 0 0; }
+  .lab { font-family: var(--font-body); font-weight: 400; font-size: 12px; color: var(--text-body); margin: 6px 0 0; }
+  .hex { font-family: var(--font-display); font-weight: 900; font-size: 11px; color: var(--text-muted); margin: 2px 0 0; text-transform: uppercase; }
+  .wrap{display:flex;gap:28px;align-items:center}.box{flex:1;display:flex;justify-content:center;padding:14px;border:1px dashed var(--border-strong);border-radius:var(--radius-sm)}.box img{width:100%;max-width:300px;height:auto;display:block}.rules{flex:1;font-size:13px;font-weight:200;line-height:1.5;margin:0;padding-left:18px}
 </style>
 </head>
 <body>
-  <div class="pane"><img src="../assets/logos/UGO_Logo_horizontal.png" alt="U-GO"></div>
-  <div class="pane ink"><img src="../assets/logos/UGO_Logo_horizontal_light.png" alt="U-GO reversed"></div>
+<div class="wrap"><div class="box"><img src="../assets/logos/UGO_Logo_horizontal.png" alt="U-GO University logo"></div>
+<ul class="rules"><li>The dashed box is the file edge: the logo plus its clear space.</li><li>Never recolour, redraw, rotate, stack, box, outline or shadow it.</li><li>Never on busy, dark, coloured or watercolour backgrounds.</li><li>Never locked up with the tagline. No white border.</li></ul></div>
 </body>
 </html>

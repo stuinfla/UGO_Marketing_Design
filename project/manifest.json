@@ -1,0 +1,100 @@
+{
+  "manifestVersion": 3,
+  "name": "U-GO University Design System",
+  "namespace": "UGOUniversityDesignSystem_5d28d6",
+  "files": [
+    "assets/notes/COMPONENTS.md",
+    "assets/notes/MIGRATION-REPORT.md",
+    "assets/notes/SKILL.from-standalone.md",
+    "components/brand/ScholarCard.d.ts",
+    "components/brand/ScholarCard.jsx",
+    "components/brand/ScholarCard.prompt.md",
+    "components/brand/StatSilhouette.d.ts",
+    "components/brand/StatSilhouette.jsx",
+    "components/brand/StatSilhouette.prompt.md",
+    "components/brand/brand.card.html",
+    "components/core/Button.d.ts",
+    "components/core/Button.jsx",
+    "components/core/Button.prompt.md",
+    "components/core/Card.d.ts",
+    "components/core/Card.jsx",
+    "components/core/Card.prompt.md",
+    "components/core/Eyebrow.d.ts",
+    "components/core/Eyebrow.jsx",
+    "components/core/Eyebrow.prompt.md",
+    "components/core/Field.d.ts",
+    "components/core/Field.jsx",
+    "components/core/Field.prompt.md",
+    "components/core/Tag.d.ts",
+    "components/core/Tag.jsx",
+    "components/core/Tag.prompt.md",
+    "components/core/core.card.html",
+    "dist/U-GO SETUP - read me first.txt",
+    "dist/skill/ugo-university-design/SKILL.md",
+    "dist/skill/ugo-university-design/brand/base.css",
+    "dist/skill/ugo-university-design/brand/colors.css",
+    "dist/skill/ugo-university-design/brand/fonts.css",
+    "dist/skill/ugo-university-design/brand/spacing.css",
+    "dist/skill/ugo-university-design/brand/styles.css",
+    "dist/skill/ugo-university-design/brand/typography.css",
+    "dist/skill/ugo-university-design/reference/brand-guide.md",
+    "guidelines/brand-logo.html",
+    "guidelines/brand-profiles.html",
+    "guidelines/brand-tagline.html",
+    "guidelines/color-canvas.html",
+    "guidelines/color-deep.html",
+    "guidelines/color-vibrant.html",
+    "guidelines/spacing-radii.html",
+    "guidelines/spacing-scale.html",
+    "guidelines/spacing-shadows.html",
+    "guidelines/type-body.html",
+    "guidelines/type-display.html",
+    "guidelines/type-scale.html",
+    "guidelines/type-serif.html",
+    "share/U-GO Brand Kit for Claude.md",
+    "tokens/base.css",
+    "tokens/colors.css",
+    "tokens/fonts.css",
+    "tokens/spacing.css",
+    "tokens/typography.css",
+    "ui_kits/slides/README.md",
+    "ui_kits/slides/gallery.html",
+    "ui_kits/website/README.md",
+    "ui_kits/website/index.html",
+    "ui_kits/website/landing-page.dc.html",
+    "ui_kits/website/landing-page.phone.dc.html"
+  ],
+  "libraries": [],
+  "components": [],
+  "lastChange": {
+    "by": "Migration",
+    "via": "standalone export",
+    "at": "2026-10-05T17:32:25.052Z",
+    "note": "migrated from the standalone version",
+    "source": "claude-design",
+    "authoredIn": "spa"
+  },
+  "assetGroups": [
+    {
+      "name": "fonts"
+    },
+    {
+      "name": "logos"
+    },
+    {
+      "name": "notes"
+    },
+    {
+      "name": "photos"
+    },
+    {
+      "name": "profiles"
+    },
+    {
+      "name": "stickers"
+    },
+    {
+      "name": "textures"
+    }
+  ]
+}

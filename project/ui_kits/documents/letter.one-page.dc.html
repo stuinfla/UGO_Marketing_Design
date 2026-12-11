@@ -1,0 +1,49 @@
+<!doctype html>
+<!-- RECIPE (tested): a one-page letter on US Letter (thank-you, invitation, update). Logo centred at the top, a Simula subject line, David ExtraLight body, signature block, contact line in the footer. Keep it to one page: cut words, never shrink the type. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Letter recipe</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/ugo/tokens.css">
+<link rel="stylesheet" href="ds/ugo/components/bundle.css">
+<script src="ds/ugo/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 816px; height: 1056px; overflow: hidden; background: var(--surface-page); color: var(--text-body); font-family: var(--font-body);">
+<x-import component-from-global-scope="UGOUniversityDesignSystem_5d28d6.PaperPage" size="letter" footer-title="ugouniversity.org · info@ugouniversity.org · @ugouniversity">
+<div style="display: flex; justify-content: center; padding-bottom: 8px;">
+<img src="[ADDRESS OF UGO_Logo_horizontal.png AS PLACED]" alt="U-GO University" style="height: 120px; width: auto;">
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px; font-size: 14px; font-weight: 400; line-height: 1.45; color: var(--text-body);">
+<p style="margin: 0;"><span class="ugo-placeholder">[DATE]</span></p>
+<p style="margin: 14px 0 0;"><span class="ugo-placeholder">[RECIPIENT NAME]</span><br><span class="ugo-placeholder">[ORGANISATION, IF ANY]</span><br><span class="ugo-placeholder">[ADDRESS LINE]</span><br><span class="ugo-placeholder">[CITY, POSTCODE]</span></p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px; margin-top: 8px;">
+<p style="margin: 0; font-family: var(--font-serif); font-weight: 400; font-size: 24px; line-height: 1.2; color: var(--text-primary);"><span class="ugo-placeholder">[One Simula line that says what this letter is about]</span></p>
+<p style="margin: 0; font-size: 16px; font-weight: 200; line-height: 1.6;">Dear <span class="ugo-placeholder">[NAME]</span>,</p>
+<p style="margin: 0; font-size: 16px; font-weight: 200; line-height: 1.6;">[First paragraph: why you are writing, in two or three sentences. Use only facts the person supplied or that are in FACTS.md.]</p>
+<p style="margin: 0; font-size: 16px; font-weight: 200; line-height: 1.6;">[Second paragraph: what happened or what the gift made possible, with one real figure if there is one.]</p>
+<p style="margin: 0; font-size: 16px; font-weight: 200; line-height: 1.6;">[Third paragraph: the one next step, or thanks. Keep the whole letter to one page.]</p>
+<p style="margin: 6px 0 0; font-size: 16px; font-weight: 200; line-height: 1.6;">With thanks,</p>
+<div style="height: 44px;"></div>
+<p style="margin: 0; font-size: 16px; font-weight: 400; line-height: 1.4; color: var(--text-primary);"><span class="ugo-placeholder">[SIGNATORY NAME]</span><br><span style="font-weight: 200; color: var(--text-body);"><span class="ugo-placeholder">[TITLE]</span>, U-GO University</span></p>
+</div>
+</x-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":816,"height":1056}}'>
+class Component extends DCLogic {
+renderVals() {
+return { yes: true };
+}
+}
+</script>
+</body>
+</html>

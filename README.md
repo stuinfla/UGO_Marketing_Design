@@ -15,9 +15,9 @@ Everyone gets the 3-page guide [`release/U-GO-AI-Guide.pdf`](release/U-GO-AI-Gui
 | You use… | Do this |
 |---|---|
 | **Claude chat or Cowork** (claude.ai / desktop app) | Download [`release/ugo-university-design.zip`](release/ugo-university-design.zip) (open it, then click **Download raw file**). In Claude: **Settings → Capabilities**, turn on *Code execution and file creation*. Then **Customize → Skills → Upload skill** and choose the zip. Now start any request with **"U-GO:"**, e.g. *"U-GO: make a 6-slide PowerPoint for donors about our Nepal programme."* Full steps: [`release/U-GO SETUP - read me first.txt`](release/U-GO%20SETUP%20-%20read%20me%20first.txt). |
-| **Claude Design** | Start a new **design system** and import this GitHub repository (or upload the `project/` folder). Tell Claude: *"Create our design system from the `project/` folder. `project/readme.md` is the brand guide."* |
+| **Claude Design** | Start a new **design system** and import this GitHub repository (or upload the `project/` folder). Tell Claude: *"Create our design system from the `project/` folder. `project/README.md` is the brand guide."* |
 | **Claude Code** | Clone this repo and open it. The skill is already linked at `.claude/skills/ugo-university-design`, and `CLAUDE.md` tells Claude how to use the brand. Ask *"Build me a landing page for our 2027 appeal"* and it comes out on-brand. To use the brand in another repo, copy `project/dist/skill/ugo-university-design/` into that repo's `.claude/skills/`. |
-| **Any designer or developer** | Link `project/styles.css` for every colour, font and spacing token. Reuse the React components in `project/components/`. Read `project/readme.md` for voice, colour and layout rules. |
+| **Any designer or developer** | Link `project/styles.css` for every colour, font and spacing token. Reuse the React components in `project/components/`. Read `project/README.md` for voice, colour and layout rules. |
 | **Just want to look** | Build the showcase (below) and open `showcase-dist/index.html`. It shows every colour, type and component card, every slide, and the website. |
 
 **Giving someone access:** this repository is private. Add each person under **Settings → Collaborators → Add people** on GitHub (a free GitHub account is enough). Anyone who only needs the skill can be sent the zip directly.
@@ -26,7 +26,7 @@ Everyone gets the 3-page guide [`release/U-GO-AI-Guide.pdf`](release/U-GO-AI-Gui
 
 | Path | What it is |
 |---|---|
-| `project/` | The design system, and the single source of truth: tokens (`styles.css` → `tokens/`), fonts, logos, silhouettes, React components, foundation cards, slide layouts and the website UI kit. `project/readme.md` is the brand guide. |
+| `project/` | The design system, and the single source of truth: tokens (`styles.css` → `tokens/`), fonts, logos, silhouettes, React components, foundation cards, slide layouts and the website UI kit. `project/README.md` is the brand guide. |
 | `release/ugo-university-design.zip` | The Claude skill, tested and ready to upload. |
 | `site/` | Production React + Vite build of ugouniversity.org (Home, Meet the Scholars, Donate). Imports components and tokens straight from `project/`. |
 | `tools/build_skill.py` | Smoke-tests the skill's PowerPoint and HTML scripts, then rebuilds the release zip. |
@@ -58,3 +58,15 @@ python tools/build_showcase.py         # -> showcase-dist/
 - **Donate form** isn't connected to a payment provider. "100% of your gift funds scholarships" is copied from the mockup and needs checking before going live.
 - **Fonts:** MD IO, Simula and David are licensed fonts and ship in this repo, the zip, the site and the showcase. Keep the repo private unless the licence allows wider sharing.
 - **PowerPoint** uses Arial Black, Georgia and Calibri Light by default, because .pptx files can't embed the web fonts. Set `UGO_BRAND_FONTS=1` for machines that have the brand fonts installed.
+
+## Rolling back
+
+The site was updated to the 9 October 2026 design system on 10 December 2026. The version it replaced is kept in two places:
+
+- **GitHub:** branch `backup/netlify-2026-10-05` holds the exact commit (`148eb2171c074ea782e5f272c46c4a2e4cd08272`) that Netlify was serving before the update.
+- **Netlify:** the `ugo-brand` site keeps the earlier deploy `6ac3d41e762e4e0008564234`. To restore it, open the site in Netlify, go to **Deploys**, open that deploy, and choose **Publish deploy**.
+
+## Notes on the 9 October update
+
+- `project/components/brand/StatSilhouette.jsx` now has the `export` keyword so the site can import it. The design-system copy was missing it.
+- The brand guide and the skill disagree on text over a colour block: `SKILL.md` says Beige, `reference/brand-guide.md` says the dark partner colour and never Beige or White. The repo follows `brand-guide.md`. U-GO marketing should confirm which is meant.

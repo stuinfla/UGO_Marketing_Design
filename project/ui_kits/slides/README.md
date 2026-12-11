@@ -1,13 +1,7 @@
-# Slides UI Kit — U-GO presentation
+# Slides kit
 
-Sample 1280×720 (16:9) slides in the U-GO brand, derived from the U-GO presentation template and event collateral. Each is a standalone HTML file linking `styles.css` and the shared assets (no bundle needed).
+Decks are built at 1920×1080 from the eighteen tested patterns in `patterns/`, written in exactly the markup the Slides type accepts. `patterns/README.md` gives the word limits for each; `gallery.html` shows them all. Every slide sits on Beige; colour arrives as blocks, discs and silhouettes; text on a colour block is that colour's own dark partner.
 
-## Slide types
-- **TitleSlide** — beige, Simula tagline headline, logo, overlapping watercolour profiles.
-- **SectionSlide** — Royal-Blue divider, big MD IO section title + number, faint inverted silhouette.
-- **StatSlide** — three impact stats set inside watercolour silhouettes (the `StatSilhouette` pattern, in plain HTML).
-- **QuoteSlide** — large Simula italic pull-quote beside a profile silhouette.
-- **ScholarSlide** — scholar feature: portrait masked into the silhouette on a Royal-Blue panel + bio.
+A good six-slide deck: `01-cover`, `03-statement` or `14-stat-silhouette`, one image slide, one evidence slide (`07`, `08` or `12`), one process or cards slide, `13-close`. Full rules: the guide, section 11.
 
-## Build more
-Reuse the patterns: beige or Royal-Blue background, MD IO uppercase headings, Simula for quotes/names, David for body, and a watercolour profile somewhere. To assemble into a deck, drop the slide markup as sibling `<section>`s inside the `deck_stage.js` starter component.
+The older 1280×720 sample slides (title, section, stat, quote, scholar) have been retired: they used dark sections and white panels that the Brand Guidelines do not allow.

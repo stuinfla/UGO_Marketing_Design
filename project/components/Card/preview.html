@@ -1,0 +1,17 @@
+<!-- @dsCard group="Core" height=270 subtitle="Beige card with a hairline, or one light-colour block with its dark partner text" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Card — preview</title>
+<style>
+  body { margin: 0; padding: 24px 28px; background: var(--surface-page); }
+  .row { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 280px)); gap: 16px; }
+</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var U = window.UGOUniversityDesignSystem_5d28d6, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', { className: 'grid' }, h(U.Card, null, 'Default Beige card with a hairline'), h(U.Card, { tone: 'orange' }, 'A colour block: Orange with its dark partner text'), h(U.Card, { tone: 'lightTeal' }, 'Light Teal block, dark green-black text'), h(U.Card, { flat: true, pad: 'md' }, 'Grouped list item (hairline, no shadow)')));
+</script>
+</body>
+</html>

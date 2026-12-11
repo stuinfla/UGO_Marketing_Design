@@ -1,0 +1,44 @@
+<!doctype html>
+<!-- RECIPE (tested): a 1080 x 1350 social post: one statistic inside the Orange profile silhouette (text in Orange's partner #30210A), an MD IO headline, the source, the logo bottom right. Use p01 with #0A2E1C, p03 with #12213B or p05 with #331C2E for other colours. Figures of five or more characters (6,715): 130px and no unit. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Portrait stat post recipe</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/ugo/tokens.css">
+<link rel="stylesheet" href="ds/ugo/components/bundle.css">
+<script src="ds/ugo/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="position: relative; width: 1080px; height: 1350px; overflow: hidden; background: var(--surface-page); font-family: var(--font-body); box-sizing: border-box; padding: 96px 88px; display: flex; flex-direction: column; gap: 28px;">
+<p style="margin: 0; font-family: var(--font-display); font-weight: 900; text-transform: uppercase; font-size: 26px; color: var(--text-muted);"><span class="ugo-placeholder">[LABEL]</span></p>
+<p style="margin: 0; font-family: var(--font-display); font-weight: 900; text-transform: uppercase; font-size: 72px; line-height: 1; color: var(--text-primary); max-width: 900px;"><span class="ugo-placeholder">[HEADLINE OF UP TO SIX WORDS]</span></p>
+<div style="position: relative; flex: 1;">
+<img src="[ADDRESS OF assets/profiles/p02.png AS PLACED]" alt="" style="position: absolute; left: 150px; top: 0; width: 620px; height: 100%; object-fit: contain;">
+<div style="position: absolute; left: 270px; top: 34%; width: 400px; display: flex; flex-direction: column; align-items: center; gap: 10px; color: #30210a; text-align: center;">
+<p style="margin: 0; font-family: var(--font-display); font-weight: 900; text-transform: uppercase; font-size: 170px; line-height: 0.9;">[N]<span style="font-size: 85px; vertical-align: top;">[%]</span></p>
+<p style="margin: 0; font-family: var(--font-serif); font-weight: 400; font-size: 32px; line-height: 1.2;"><span class="ugo-placeholder">[what the number counts, up to 8 words]</span></p>
+</div>
+</div>
+<div style="display: flex; align-items: flex-end; gap: 24px;">
+<p style="margin: 0; font-size: 24px; font-weight: 400; color: var(--text-muted);">Source: <span class="ugo-placeholder">[NAME THE SOURCE]</span></p>
+<div style="flex: 1;"></div>
+<img src="[ADDRESS OF UGO_Logo_horizontal.png AS PLACED]" alt="U-GO University" style="width: 330px; height: auto;">
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1080,"height":1350}}'>
+class Component extends DCLogic {
+renderVals() {
+return { yes: true };
+}
+}
+</script>
+</body>
+</html>

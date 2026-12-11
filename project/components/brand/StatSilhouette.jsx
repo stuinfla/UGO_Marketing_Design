@@ -6,15 +6,17 @@ import React from "react";
  * inside a watercolour profile silhouette, with a caption beneath the number.
  *
  * Pass `profileSrc` = the path to one of the watercolour profile PNGs
- * (assets/profiles/p01–p05.png). The number colour defaults to the deep
- * ink; override with `numberColor` for a knockout on darker silhouettes.
+ * (assets/profiles/p01–p05.png). The number colour defaults to that
+ * profile's dark partner (Brand Guidelines colour pairings).
  */
+export const PROFILE_INK = { p01: "#0a2e1c", p02: "#30210a", p03: "#12213b", p04: "#1c3b40", p05: "#331c2e" };
+const inkFor = (src) => { const m = /(p0[1-5])\.png/.exec(src || ""); return m ? PROFILE_INK[m[1]] : "#1c3b40"; };
 export function StatSilhouette({
   value,
   unit = "%",
   caption,
   profileSrc,
-  numberColor = "var(--ugo-royal-blue)",
+  numberColor,
   captionColor,
   width = 300,
   style = {},
@@ -24,7 +26,7 @@ export function StatSilhouette({
     <figure
       style={{
         position: "relative",
-        width: typeof width === "number" ? `${width}px` : width,
+        width: typeof width === "number" || /^\d+$/.test(String(width)) ? `${width}px` : width,
         margin: 0,
         ...style,
       }}
@@ -53,24 +55,25 @@ export function StatSilhouette({
             fontFamily: "var(--font-display)",
             fontWeight: 900,
             lineHeight: 0.9,
-            letterSpacing: "0.005em",
-            color: numberColor,
-            fontSize: "clamp(40px, 7vw, 72px)",
+            letterSpacing: 0,
+            color: numberColor || inkFor(profileSrc),
+            fontSize: Math.round((typeof width === "number" ? width : parseFloat(width) || 300) * 0.24) + "px",
             display: "inline-flex",
             alignItems: "flex-start",
           }}
         >
+          {unit === "$" && <span style={{ fontSize: "0.5em", marginTop: "0.12em" }}>$</span>}
           {value}
-          <span style={{ fontSize: "0.42em", marginTop: "0.25em" }}>{unit}</span>
+          {unit && unit !== "$" && <span style={{ fontSize: "0.5em", marginTop: "0.12em" }}>{unit}</span>}
         </span>
         {caption && (
           <span
             style={{
-              fontFamily: "var(--font-body)",
+              fontFamily: "var(--font-serif)",
               fontWeight: 400,
-              fontSize: "13px",
+              fontSize: Math.max(13, Math.round((typeof width === "number" ? width : parseFloat(width) || 300) * 0.05)) + "px",
               lineHeight: 1.3,
-              color: captionColor || numberColor,
+              color: captionColor || numberColor || inkFor(profileSrc),
               maxWidth: "62%",
               marginTop: "8px",
             }}

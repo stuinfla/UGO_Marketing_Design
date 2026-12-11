@@ -1,0 +1,45 @@
+<!doctype html>
+<!-- RECIPE (tested): a certificate on landscape US Letter (1056 x 816). Logo centred at the top, MD IO title, the name in Simula, one line of what was completed, two signature lines, a Light Teal frame and a profile silhouette. For U-GO AI certificates use UGO_AI_Logo_clean.png in place of the logo. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Certificate recipe</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/ugo/tokens.css">
+<link rel="stylesheet" href="ds/ugo/components/bundle.css">
+<script src="ds/ugo/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="position: relative; width: 1056px; height: 816px; overflow: hidden; background: var(--surface-page); color: var(--text-body); font-family: var(--font-body); box-sizing: border-box; padding: 40px;">
+<div style="position: absolute; inset: 28px; border: 6px solid var(--ugo-light-teal); border-radius: 22px;"></div>
+<img src="[ADDRESS OF assets/profiles/p03.png AS PLACED]" alt="" style="position: absolute; right: 40px; bottom: 34px; width: 330px; height: 470px; object-fit: contain; object-position: bottom right;">
+<div style="position: relative; height: 100%; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 36px 240px 24px 120px; box-sizing: border-box;">
+<img src="[ADDRESS OF UGO_Logo_horizontal.png AS PLACED]" alt="U-GO University" style="height: 110px; width: auto;">
+<div style="flex: 1;"></div>
+<p style="margin: 0; font-family: var(--font-display); font-weight: 900; text-transform: uppercase; font-size: 46px; line-height: 1; color: var(--text-primary);">Certificate of completion</p>
+<p style="margin: 22px 0 0; font-family: var(--font-serif); font-weight: 400; font-size: 24px; line-height: 1.2; color: var(--text-primary);">This certifies that</p>
+<p style="margin: 14px 0 0; font-family: var(--font-serif); font-weight: 400; font-size: 54px; line-height: 1.1; color: var(--text-primary);"><span class="ugo-placeholder">[SCHOLAR NAME]</span></p>
+<p style="margin: 18px 0 0; max-width: 560px; font-size: 18px; font-weight: 200; line-height: 1.5;">has completed <span class="ugo-placeholder">[PROGRAMME NAME]</span>, <span class="ugo-placeholder">[WHAT IT COVERED IN ONE LINE]</span>, on <span class="ugo-placeholder">[DATE]</span>.</p>
+<div style="flex: 1;"></div>
+<div style="display: flex; gap: 96px; justify-content: center;">
+<div style="width: 240px; border-top: 1px solid var(--border-strong); padding-top: 8px; font-size: 14px; font-weight: 400; line-height: 1.35; color: var(--text-primary);"><span class="ugo-placeholder">[SIGNATORY NAME]</span><br><span style="font-weight: 200; color: var(--text-body);"><span class="ugo-placeholder">[TITLE]</span></span></div>
+<div style="width: 240px; border-top: 1px solid var(--border-strong); padding-top: 8px; font-size: 14px; font-weight: 400; line-height: 1.35; color: var(--text-primary);"><span class="ugo-placeholder">[SIGNATORY NAME]</span><br><span style="font-weight: 200; color: var(--text-body);"><span class="ugo-placeholder">[TITLE]</span></span></div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1056,"height":816}}'>
+class Component extends DCLogic {
+renderVals() {
+return { yes: true };
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<!-- @dsCard group="Documents" height=200 subtitle="A tinted box for the key point" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Callout — preview</title>
+<style>
+  body { margin: 0; padding: 24px 28px; background: var(--surface-page); }
+</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var U = window.UGOUniversityDesignSystem_5d28d6, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', { style: { display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: 16 } }, h(U.Callout, { title: 'Key points' }, h('p', null, 'The three or four things a busy reader must know.')), h(U.Callout, { title: 'What we need', tone: 'ink' }, h('p', null, 'One clear ask, in one sentence.'))));
+</script>
+</body>
+</html>

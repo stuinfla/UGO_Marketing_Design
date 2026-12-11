@@ -1,0 +1,85 @@
+{
+  "v": 3,
+  "assetGroups": {
+    "logos": {
+      "files": {},
+      "name": "logos",
+      "order": []
+    },
+    "notes": {
+      "files": {},
+      "name": "notes",
+      "order": []
+    },
+    "photos": {
+      "files": {},
+      "name": "photos",
+      "order": []
+    },
+    "profiles": {
+      "files": {},
+      "name": "profiles",
+      "order": []
+    },
+    "stickers": {
+      "files": {},
+      "name": "stickers",
+      "order": []
+    },
+    "textures": {
+      "files": {},
+      "name": "textures",
+      "order": []
+    },
+    "examples": {
+      "files": {},
+      "name": "examples",
+      "order": []
+    }
+  },
+  "blobs": {},
+  "createdOnFiles": {
+    "at": "2026-10-05T17:32:25.052Z",
+    "v": 1
+  },
+  "docs": {
+    "readme": "project/README.md",
+    "sections": [
+      "project/FACTS.md",
+      "project/ui_kits/slides/patterns/README.md",
+      "project/ui_kits/slides/README.md",
+      "project/ui_kits/documents/README.md",
+      "project/ui_kits/website/README.md",
+      "project/share/U-GO Brand Kit for Claude.md"
+    ]
+  },
+  "groups": [
+    "examples",
+    "logos",
+    "notes",
+    "photos",
+    "profiles",
+    "stickers",
+    "textures"
+  ],
+  "layout": "files",
+  "libraries": [
+    {
+      "name": "react",
+      "version": "18"
+    },
+    {
+      "name": "react-dom",
+      "version": "18"
+    }
+  ],
+  "namespace": "UGOUniversityDesignSystem_5d28d6",
+  "sections": {},
+  "title": "U-GO University Design System",
+  "lastChange": {
+    "by": "Stuart Kerr",
+    "at": "2026-10-08T08:00:00Z",
+    "via": "Cowork",
+    "note": "Whole system brought in line with the Brand Guidelines: no white anywhere, colour pairings in every component, David ExtraLight body, no letter spacing, tagline without full stop, logo cropped with clear space and sized by the 1/6 rule, guideline cards rewritten, old slides and website screens retired, new letter, certificate, social and landing-page recipes, slide gallery, Claude skill and share kits rewritten, public facts from ugouniversity.org, blind-tested on ten staff requests"
+  }
+}

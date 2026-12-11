@@ -1,0 +1,44 @@
+<!doctype html>
+<!-- RECIPE (tested): a 1080 x 1080 social post in the brand's colour block type: two or three short MD IO lines, each on a Light Teal block with its dark partner text, one Simula line, the link, the logo bottom right. Change the block colour and its partner together (see the pairings). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Square social post recipe</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/ugo/tokens.css">
+<link rel="stylesheet" href="ds/ugo/components/bundle.css">
+<script src="ds/ugo/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="position: relative; width: 1080px; height: 1080px; overflow: hidden; background: var(--surface-page); font-family: var(--font-body); box-sizing: border-box; padding: 96px 88px; display: flex; flex-direction: column; gap: 36px;">
+<p style="margin: 0; font-family: var(--font-display); font-weight: 900; text-transform: uppercase; font-size: 26px; color: var(--text-muted);"><span class="ugo-placeholder">[LABEL: U-GO AI · APPLICATIONS OPEN]</span></p>
+<div style="flex: 1;"></div>
+<div style="display: flex; flex-direction: column; align-items: flex-start;">
+<p style="margin: 0; font-family: var(--font-display); font-weight: 900; text-transform: uppercase; font-size: 104px; line-height: 1; color: #0a2e1c; background: var(--ugo-light-teal); padding: 8px 20px 0;"><span class="ugo-placeholder">[KEY WORDS]</span></p>
+<p style="margin: 0; font-family: var(--font-display); font-weight: 900; text-transform: uppercase; font-size: 104px; line-height: 1; color: #0a2e1c; background: var(--ugo-light-teal); padding: 8px 20px 0;"><span class="ugo-placeholder">[IN TWO OR]</span></p>
+<p style="margin: 0; font-family: var(--font-display); font-weight: 900; text-transform: uppercase; font-size: 104px; line-height: 1; color: #0a2e1c; background: var(--ugo-light-teal); padding: 8px 20px 0;"><span class="ugo-placeholder">[THREE LINES]</span></p>
+</div>
+<p style="margin: 0; font-family: var(--font-serif); font-weight: 400; font-size: 44px; line-height: 1.2; color: var(--text-primary); max-width: 820px;"><span class="ugo-placeholder">[One Simula line that explains it]</span></p>
+<div style="flex: 1;"></div>
+<div style="display: flex; align-items: flex-end; gap: 24px;">
+<p style="margin: 0; font-size: 30px; font-weight: 400; color: var(--text-primary);"><span class="ugo-placeholder">[ugoai.org or ugouniversity.org]</span></p>
+<div style="flex: 1;"></div>
+<img src="[ADDRESS OF UGO_Logo_horizontal.png AS PLACED]" alt="U-GO University" style="width: 290px; height: auto;">
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1080,"height":1080}}'>
+class Component extends DCLogic {
+renderVals() {
+return { yes: true };
+}
+}
+</script>
+</body>
+</html>

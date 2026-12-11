@@ -19,9 +19,9 @@ export function Button({
   const Tag = as;
 
   const sizes = {
-    sm: { fontSize: "12px", padding: "9px 18px", letterSpacing: "0.1em" },
-    md: { fontSize: "14px", padding: "13px 26px", letterSpacing: "0.09em" },
-    lg: { fontSize: "16px", padding: "17px 36px", letterSpacing: "0.08em" },
+    sm: { fontSize: "12px", padding: "9px 18px", letterSpacing: 0 },
+    md: { fontSize: "14px", padding: "13px 26px", letterSpacing: 0 },
+    lg: { fontSize: "16px", padding: "17px 36px", letterSpacing: 0 },
   };
 
   const base = {

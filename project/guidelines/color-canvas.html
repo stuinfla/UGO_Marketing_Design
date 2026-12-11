@@ -1,27 +1,23 @@
-<!-- @dsCard group="Colors" viewport="700x250" name="Canvas & ink" subtitle="Beige page, Royal Blue ink — the everyday pairing" -->
+<!-- @dsCard group="Colors" viewport="700x260" name="Background and ink" subtitle="Background Beige is the only background. No white, no black" -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../components/bundle.css">
 <style>
-  body { margin: 0; padding: 26px 32px; background: #fff; }
-  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
-  .tile { border-radius: var(--radius-md); padding: 18px; height: 84px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: var(--shadow-sm); }
-  .name { font-family: var(--font-display); font-weight: 900; text-transform: uppercase; font-size: 14px; letter-spacing: .06em; }
-  .meta { font-family: var(--font-body); font-weight: 400; font-size: 12px; }
+  body { margin: 0; padding: 26px 32px; background: var(--surface-page); color: var(--text-body); font-family: var(--font-body); }
+  .note { font-family: var(--font-body); font-weight: 400; font-size: 12px; line-height: 1.4; color: var(--text-muted); margin: 12px 0 0; }
+  .lab { font-family: var(--font-body); font-weight: 400; font-size: 12px; color: var(--text-body); margin: 6px 0 0; }
+  .hex { font-family: var(--font-display); font-weight: 900; font-size: 11px; color: var(--text-muted); margin: 2px 0 0; text-transform: uppercase; }
+  .row{display:flex;gap:14px}.t{flex:1;border-radius:var(--radius-md);padding:16px;height:96px;border:1px solid var(--border-hairline);display:flex;flex-direction:column;justify-content:flex-end}.nm{font-family:var(--font-display);font-weight:900;font-size:14px;text-transform:uppercase;margin:0}.mt{font-size:12px;font-weight:400;margin:2px 0 0}
 </style>
 </head>
 <body>
-  <div class="grid">
-    <div class="tile" style="background:var(--ugo-beige); border:1px solid var(--border-hairline)">
-      <span class="name" style="color:var(--text-primary)">Page · Beige</span><span class="meta" style="color:var(--text-muted)">#F1F1EC · --surface-page</span></div>
-    <div class="tile" style="background:var(--ugo-white); border:1px solid var(--border-hairline)">
-      <span class="name" style="color:var(--text-primary)">Card · White</span><span class="meta" style="color:var(--text-muted)">#FFFFFF · --surface-card</span></div>
-    <div class="tile" style="background:var(--ugo-royal-blue)">
-      <span class="name" style="color:var(--text-on-dark)">Ink · Royal Blue</span><span class="meta" style="color:var(--ugo-light-teal)">#1C3B40 · --text-primary</span></div>
-    <div class="tile" style="background:var(--text-body)">
-      <span class="name" style="color:var(--text-on-dark)">Body ink</span><span class="meta" style="color:var(--ugo-light-teal)">#34403F · --text-body</span></div>
-  </div>
+<div class="row">
+<div class="t" style="background:#F1F1EC"><p class="nm" style="color:#1C3B40">Background Beige</p><p class="mt" style="color:#586362">#F1F1EC · every page, slide and band</p></div>
+<div class="t" style="background:#F1F1EC"><p class="nm" style="color:#1C3B40">Dark Teal (dark) ink</p><p class="mt" style="color:#586362">#1C3B40 · headlines, logo, buttons</p></div>
+<div class="t" style="background:#F1F1EC"><p class="nm" style="color:#34403F">Body text</p><p class="mt" style="color:#586362">#34403F · muted #586362</p></div>
+</div><p class="note">Do not use white as a background or as a colour for type. Cards are Beige with a hairline border, or one light-colour block.</p>
 </body>
 </html>

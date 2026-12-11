@@ -1,7 +1,7 @@
 /* ============================================================
    U-GO University — Typography tokens
    Three voices:
-   • MD IO   — display. ALL CAPS, tight tracking. Headlines, nav,
+   • MD IO   — display. ALL CAPS, never tracked. Headlines, nav,
                logo, big stat numbers, section labels.
    • Simula  — serif. Sentence case (often italic). Editorial
                headlines, scholar names, pull quotes.
@@ -38,8 +38,8 @@
   --leading-body:   1.55;  /* paragraphs */
 
   /* ---- Tracking ---- */
-  --tracking-display: 0.005em;  /* MD IO is already tight; barely positive */
-  --tracking-label:   0.12em;   /* spaced small-caps nav / eyebrows */
+  --tracking-display: 0;   /* Brand Guidelines: never change tracking */
+  --tracking-label:   0;
   --tracking-body:    0;
 }
 

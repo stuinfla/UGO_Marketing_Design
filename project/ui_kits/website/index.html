@@ -1,43 +1,35 @@
-<!-- @dsCard group="Website" viewport="1280x820" name="ugouniversity.org" -->
-<!-- @startingPoint section="Website" subtitle="U-GO marketing site — home, scholars, donate" viewport="1280x900" -->
+<!-- @dsCard group="Website" viewport="1280x820" name="Landing page" subtitle="A page built from the layout components, all on Beige" -->
+<!-- @startingPoint section="Website" subtitle="Landing page built from the layout components (recipe: landing-page.dc.html)" viewport="1280x900" -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>U-GO University</title>
-<link rel="icon" href="../../assets/logos/UGO_Favicon.png">
-<link rel="stylesheet" href="../../styles.css">
-<style>
-  html, body { margin: 0; background: var(--surface-page); }
-  #root { min-height: 100vh; }
-</style>
+<title>U-GO landing page example</title>
+<link rel="stylesheet" href="../../tokens.css">
+<link rel="stylesheet" href="../../components/bundle.css">
+<style> html, body { margin: 0; background: var(--surface-page); } </style>
 </head>
 <body>
-  <div id="root"></div>
-  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
-  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
-  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
-  <script src="../../_ds_bundle.js"></script>
-  <script type="text/babel" src="Header.jsx"></script>
-  <script type="text/babel" src="Footer.jsx"></script>
-  <script type="text/babel" src="HomeScreen.jsx"></script>
-  <script type="text/babel" src="ScholarsScreen.jsx"></script>
-  <script type="text/babel" src="DonateScreen.jsx"></script>
-  <script type="text/babel">
-    function App() {
-      const [route, setRoute] = React.useState("home");
-      const onNav = (r) => { setRoute(r); window.scrollTo({ top: 0, behavior: "smooth" }); };
-      const Screen = { home: window.HomeScreen, scholars: window.ScholarsScreen, donate: window.DonateScreen }[route] || window.HomeScreen;
-      return (
-        <>
-          <window.Header route={route} onNav={onNav} />
-          <main><Screen onNav={onNav} /></main>
-          <window.Footer onNav={onNav} />
-        </>
-      );
-    }
-    ReactDOM.createRoot(document.getElementById('root')).render(<App/>);
-  </script>
+<div id="root"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin="anonymous"></script>
+<script src="../../components/bundle.js"></script>
+<script>
+  var U = window.UGOUniversityDesignSystem_5d28d6, h = React.createElement;
+  var logo = '../../assets/logos/UGO_Logo_horizontal.png';
+  var nav = [{ label: 'The program', href: '#program' }, { label: 'How it works', href: '#how' }, { label: 'Contact', href: '#contact' }];
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
+    h(U.SiteHeader, { logoSrc: logo, logoAlt: 'U-GO University', links: nav }, h(U.Button, { as: 'a', href: '#apply', size: 'sm' }, 'Apply')),
+    h('main', null,
+      h(U.Hero, { eyebrow: 'U-GO AI program', title: 'Build with AI, not around it', serifLine: 'Free, online, *taught by AI practitioners*', body: 'Live sessions over Zoom, about 15 hours of self-paced courses and a certificate of completion.', imageSrc: '../../assets/examples/lecture-hall.webp', imageAlt: 'Students in a lecture hall facing a projected screen', imageCaption: 'Illustrative image', imageRatio: '3 / 2' },
+        h(U.Button, { as: 'a', href: '#apply', size: 'lg' }, 'Apply now'), h(U.Button, { as: 'a', href: '#how', size: 'lg', variant: 'secondary' }, 'How it works')),
+      h(U.Section, { id: 'program', tone: 'card', eyebrow: 'So far', title: 'Since June 2025' },
+        h(U.StatRow, { stats: [{ value: '2,640', label: 'students reached', tone: 'lightTeal' }, { value: '73', label: 'live sessions', tone: 'orange' }, { value: '9', label: 'countries', tone: 'cornflower' }] })),
+      h(U.Section, { id: 'how', tone: 'page', eyebrow: 'How it works', title: 'Three ways to learn' },
+        h(U.Timeline, { steps: [{ title: 'Live Intro', text: 'A 60 to 90 minute session on AI fundamentals.', tone: 'lightTeal' }, { title: 'AI Advanced', text: 'A deeper track for students ready to build.', tone: 'orange' }, { title: 'Office Hours', text: 'Small-group coaching and questions.', tone: 'cornflower' }] })),
+      h(U.CTABand, { id: 'apply', eyebrow: 'Take part', serifLine: 'Make opportunity *as universal as talent*', body: 'One clear ask, one button.' }, h(U.Button, { as: 'a', href: '#', size: 'lg' }, 'Apply now'))),
+    h(U.SiteFooter, { logoSrc: logo, logoAlt: 'U-GO University', links: nav, note: 'ugouniversity.org · info@ugouniversity.org' })));
+</script>
 </body>
 </html>

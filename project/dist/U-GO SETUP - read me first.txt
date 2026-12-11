@@ -1,21 +1,15 @@
-U-GO UNIVERSITY BRAND KIT FOR CLAUDE — SETUP (one time, about 2 minutes)
+U-GO UNIVERSITY BRAND KIT FOR CLAUDE: SETUP (one time, about 2 minutes)
 
-You need: a Claude account (claude.ai website or the Claude desktop app). Do NOT unzip this file.
+The easiest way for staff is the U-GO design system itself (open it in Claude and ask). This folder is the same brand as a Claude skill, for people who want it inside ordinary Claude chats.
 
-1. Open Claude. Click your name/initials (bottom left) > Settings > Capabilities.
-   Turn ON "Code execution and file creation".
-2. In the left sidebar go to Customize > Skills.
-3. Click "+" / "Upload skill" and choose ugo-university-design.zip.
-4. Make sure "ugo-university-design" is switched ON.
+1. Download the folder dist/skill/ugo-university-design and zip it (the zip must contain the folder).
+2. Open Claude. Settings > Capabilities: turn ON "Code execution and file creation".
+3. Customize > Skills > "+" > Upload skill > choose the zip. Make sure "ugo-university-design" is ON.
 
-That's it. From now on, in ANY chat, just start your request with "U-GO:"
-
+Then start a request with "U-GO:"
    U-GO: make a 6-slide PowerPoint for donors about our Nepal programme.
-   U-GO: build a one-page landing page for our 2027 scholarship appeal.
    U-GO: turn this report (attached) into a branded PDF one-pager.
-   U-GO: write 3 LinkedIn posts announcing 50 new scholars, plus a square image for each.
+   U-GO: make a square LinkedIn image announcing the next AI class.
 
-Claude will use the real U-GO fonts, colours, logo and watercolour silhouettes and give you a finished file to download.
-
-Tip: attach real photos of scholars and say "use these photos" for the best results.
-If the brand fonts aren't installed on your computer, PowerPoint will show similar standard fonts. Websites and PDFs use the real fonts.
+Everything comes out on Beige, with the official colour pairings, fonts and logo.
+If the brand fonts are not installed on a computer, PowerPoint shows similar standard fonts. PDFs and web pages use the real fonts.

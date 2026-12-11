@@ -1,5 +1,5 @@
 import { Button, Eyebrow, ScholarCard, StatSilhouette, Tag } from "../ds.js";
-import { profiles, textures } from "../assets.js";
+import { profiles } from "../assets.js";
 import { countries, scholars, stats } from "../content.js";
 
 const serifHeading = { fontFamily: "var(--font-serif)", fontWeight: 400, textTransform: "none", letterSpacing: 0 };
@@ -30,11 +30,11 @@ export function HomeScreen({ onNav }) {
         </div>
       </section>
 
-      <section className="band-white">
+      <section className="band-line">
         <div className="wrap" style={{ paddingTop: "clamp(48px,6vw,80px)", paddingBottom: "clamp(48px,6vw,80px)" }}>
           <div className="stats">
             {stats.map((s) => (
-              <StatSilhouette key={s.value} value={s.value} caption={s.caption} profileSrc={s.profile} width={230} />
+              <StatSilhouette key={s.value} value={s.value} unit={s.unit} caption={s.caption} profileSrc={s.profile} numberColor={s.ink} width={280} />
             ))}
           </div>
         </div>
@@ -45,9 +45,9 @@ export function HomeScreen({ onNav }) {
           <h2 style={sectionTitle}>Where we work</h2>
         </div>
         <div className="where">
-          {/* The watercolour region map wasn't in the asset package; the texture stands in for it. */}
+          {/* The region map isn't in the asset package; a profile silhouette on Beige stands in for it. */}
           <div className="where-map">
-            <img src={textures.cornflower} alt="" />
+            <img src={profiles.p03} alt="" />
           </div>
           <div className="where-list">
             {countries.map(([c, tone]) => <Tag key={c} tone={tone} dot>{c}</Tag>)}
@@ -55,7 +55,7 @@ export function HomeScreen({ onNav }) {
         </div>
       </section>
 
-      <section className="band-white">
+      <section className="band-line">
         <div className="wrap" style={sectionPad}>
           <div style={{ textAlign: "center", marginBottom: 48 }}>
             <h2 style={sectionTitle}>Meet the scholars</h2>
@@ -68,13 +68,13 @@ export function HomeScreen({ onNav }) {
         </div>
       </section>
 
-      <section className="band-ink">
-        <div className="wrap" style={{ paddingTop: "clamp(56px,7vw,90px)", paddingBottom: "clamp(56px,7vw,90px)", textAlign: "center" }}>
-          <h2 style={{ ...serifHeading, fontSize: "clamp(28px,3.8vw,48px)", lineHeight: 1.08, color: "var(--ugo-beige)", margin: "0 auto", maxWidth: "18ch" }}>
+      <section className="wrap" style={sectionPad}>
+        <div className="cta-block" style={{ padding: "clamp(40px,6vw,80px) clamp(24px,5vw,64px)", textAlign: "center" }}>
+          <h2 style={{ ...serifHeading, fontSize: "clamp(28px,3.8vw,48px)", lineHeight: 1.08, color: "var(--ugo-light-teal-deep)", margin: "0 auto", maxWidth: "18ch" }}>
             Make opportunity as universal as talent.
           </h2>
           <div style={{ marginTop: 32 }}>
-            <Button variant="onColor" size="lg" onClick={() => onNav("donate")}>Fund a scholar</Button>
+            <Button variant="primary" size="lg" onClick={() => onNav("donate")}>Fund a scholar</Button>
           </div>
         </div>
       </section>
